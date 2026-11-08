@@ -699,6 +699,9 @@ const GEO = {
     { name: "Springfield", country_code: "US", admin1: "Massachusetts", timezone: "America/New_York", population: 154341, feature_code: "PPL" },
     { name: "Springfield", country_code: "US", admin1: "Illinois", timezone: "America/Chicago", population: 114394, feature_code: "PPLA" },
   ],
+  "fort wayne": [
+    { name: "Fort Wayne", country_code: "US", country: "United States", admin1: "Indiana", timezone: "America/Indiana/Indianapolis", population: 263886, feature_code: "PPLA2" },
+  ],
   paris: [
     { name: "Paris", country_code: "US", admin1: "Texas", timezone: "America/Chicago", population: 24782, feature_code: "PPLA2" },
     { name: "Paris", country_code: "US", admin1: "Kentucky", timezone: "America/New_York", population: 9870, feature_code: "PPLA2" },
@@ -738,6 +741,18 @@ test("places that are not built in are looked up online by name only", async () 
     assert.ok(!/time|current|what/.test(parsed.searchParams.get("name")), url);
   }
   assert.equal(new URL(geo.calls[1]).searchParams.get("countryCode"), "US");
+});
+
+test("Indiana places get their state code, and “in” stays a connector", async () => {
+  const geo = geocoder();
+  const { html } = await run("current time fort wayne", { fetch: geo.fetch });
+  assert.equal(attr(html, "data-tz-label"), "Fort Wayne, IN");
+  const named = await run("current time fort wayne indiana", { fetch: geo.fetch });
+  assert.equal(attr(named.html, "data-tz-label"), "Fort Wayne, IN");
+  assert.equal(new URL(geo.calls.at(-1)).searchParams.get("countryCode"), "US");
+  // "In" is never read as the state: it connects the place to the question.
+  assert.deepEqual(_internals.parse("time in tokyo").zones.map((entry) => entry.zone), ["Asia/Tokyo"]);
+  assert.equal(attr((await run("what time is it in fort wayne", { fetch: geo.fetch })).html, "data-tz-label"), "Fort Wayne, IN");
 });
 
 test("looked-up places work in conversions, differences and daylight saving questions", async () => {
