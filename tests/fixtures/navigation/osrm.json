@@ -1,0 +1,953 @@
+{
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/-74.006015,40.712728;-75.163526,39.952724?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 152300.7,
+     "duration": 7585.5,
+     "geometry": "kzzslApm}clCmtYhsBomYndoBz~GxrsBleo@filAdgGabU~sTjuKxfgGjnjEvppAjm_EhhcAbkmAdjfCxgxAz}aId~jCtr|ChcwFlceCz_`Dh}Dz`tA{p~@`ozErih@~mRzpyCfm{Frcf@t}|Axpe@zq_@|zz@~vfBugC~~i@|fKur@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Park Row",
+     "distance": 71.6957194,
+     "location": [
+      -74.005737,
+      40.712118
+     ]
+    },
+    {
+     "name": "John F. Kennedy Boulevard",
+     "distance": 69.2586201,
+     "location": [
+      -75.163486,
+      39.953347
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/-74.006015,40.712728;-75.163526,39.952724?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 158191.5,
+     "duration": 31459.3,
+     "geometry": "_t|slArp}clCnklC|~fAb{qCzkCjkaGde`AbmkAhscAvkC~`_@~|y@p{m@duGfmd@daVuInIftUlrTd}Khlb@jhAdy_@th{Arsw@vif@li~IjxiOfilAfyrG~loBnqcFtgRd`tAphEnfu@w}Xxtm@j~WbobAcyVbjy@ruNzmt@}bf@||r@ok@hmbAukWhhYxaaA`ccCzgt@l{m@v}Ftfo@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 39.68280532,
+     "location": [
+      -74.005786,
+      40.71304
+     ]
+    },
+    {
+     "name": "",
+     "distance": 0.6081961889,
+     "location": [
+      -75.163533,
+      39.952725
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-74.006015,40.712728;-75.163526,39.952724?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 148200.2,
+     "duration": 113510,
+     "geometry": "_t|slArp}clChwsBhxbBb{k@j}}@bbG|blDwoi@~sdBfw{@xavAtn_A`lu@`b`DnxhFtaa@h{mBb_xAbloBlvxA~p}ElqsAlyVn_~DtgxCrnbCd_~Dv{y@`ac@v~y@`twAny}@ngh@ti{BpoiGrxkApkuBn}t@jeg@qrAj`f@xiQ|hC"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 39.68280532,
+     "location": [
+      -74.005786,
+      40.71304
+     ]
+    },
+    {
+     "name": "",
+     "distance": 0.6081961889,
+     "location": [
+      -75.163533,
+      39.952725
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/-73.985532,40.757955;-71.057830,42.358834?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 341635.3,
+     "duration": 16478,
+     "geometry": "kktvlAb_vblCmaJtfYs_fDqtmBzld@iwsE}plBuhc@ssjD}prDwicE_cqNwzy@}wkA_v^qbqEcztAm{cDekI_{wA}gdBi_Woot@{nbEqmvByx|Amp~C{jmHcgmDiliByklAqoaByduAnqEwh{Gk}qCqmlAwyoAq{n@q}}Cuyq@_nk@crfB{tnFa`Em~mByrpDaihIa~~IkssGwrsDmfvQyzOy|mG_nmAqauB}qxAip{G`aG{ytAcsyAmaqJneUumgFgmWeiB"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "7th Avenue",
+     "distance": 0.606262712,
+     "location": [
+      -73.985538,
+      40.757958
+     ]
+    },
+    {
+     "name": "State Street / Court Street / Washington Street",
+     "distance": 0.1110805711,
+     "location": [
+      -71.05783,
+      42.358833
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/-73.985532,40.757955;-71.057830,42.358834?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 448033.4,
+     "duration": 41578.6,
+     "geometry": "kktvlAb_vblCha[gn]yzkBwuqCo_E}ddFijsBkdx@cqeCgksFgzeBey{GwqzCatrUsqiIizxx@|~Us{sJsz{Awp~[e_cGuxgc@aakDss}P~p{@o~aBix^pbKe_eBdf}GbyN|tiEyzaFnevEu`vHbh`Aal}CvmaByb|JkrnBwpdErnMmhr@}rz@qq}AzwPorWcd]oftCli{Ce{l@~wrB"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "7th Avenue",
+     "distance": 0.606262712,
+     "location": [
+      -73.985538,
+      40.757958
+     ]
+    },
+    {
+     "name": "State Street / Court Street / Washington Street",
+     "distance": 0.1110805711,
+     "location": [
+      -71.05783,
+      42.358833
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-73.985532,40.757955;-71.057830,42.358834?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 358874,
+     "duration": 287239.3,
+     "geometry": "kktvlAb_vblCgekGg~lF_xf@ckeDsxjFuc}Hklm@_dxEgjzBughE}va@ybyGuj_BcnqBokQsnpDk|_Bsf_EuzdBafcCidkFupyAsoiHaleH{xaCc_n@{uw@gdeBcbrA{tc@whXwybCubmAmnWeoPqf{Awt_Beam@{~`BmxyGiWkynDm{bC{f{Eql|Bwq`J{{DsweBon~DmweEcrzAcmyE`kBo|aBsscFqkqJsmZiunFocrAaiiD}aGge{Do}s@oi`E"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "7th Avenue",
+     "distance": 0.606262712,
+     "location": [
+      -73.985538,
+      40.757958
+     ]
+    },
+    {
+     "name": "State Street / Court Street / Washington Street",
+     "distance": 0.1110805711,
+     "location": [
+      -71.05783,
+      42.358833
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/-122.674194,45.520247;-122.330062,47.603832?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 279419.2,
+     "duration": 12408.8,
+     "geometry": "}riyuA`bm~hFqlvCjzRaqxFwsx@wvuGhpeBunaGplgGspzFnvkBompF_c\\ce~Bfi|@uw_Na|iA{~sDxscEsk{C}zBsesB|ccAkznMeiiF}_jC}ksQinfCsdcFmfjBioMmo[mdtFyvsCgylAqsjD}qEarbBarv@}kzGf{aC"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Southwest Harvey Milk Street",
+     "distance": 6.678536732,
+     "location": [
+      -122.674225,
+      45.520191
+     ]
+    },
+    {
+     "name": "Cherry Street",
+     "distance": 44.88797151,
+     "location": [
+      -122.330377,
+      47.604175
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/-122.674194,45.520247;-122.330062,47.603832?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 280483.3,
+     "duration": 64286.7,
+     "geometry": "}riyuA`bm~hFin~BqkLqxQpme@yjkGgtdAyliG|dmBqc`GxqfGspzFnvkBompF_c\\ce~Bfi|@uw_Na|iAam|Bd|z@ygiAdp`Cq~iC|sBu{qBnybA}ouLqm|E_p_AqytJc|h@y_]o`h@macCcsoCmae@mheEahyCeghDuzf@osx@clhA_`iEd|EkpiD_iiAgld@c`x@{xI}{kC"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Southwest Harvey Milk Street",
+     "distance": 6.678536732,
+     "location": [
+      -122.674225,
+      45.520191
+     ]
+    },
+    {
+     "name": "",
+     "distance": 11.02070269,
+     "location": [
+      -122.33004,
+      47.603734
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-122.674194,45.520247;-122.330062,47.603832?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 299791.4,
+     "duration": 238843.2,
+     "geometry": "_wiyuAx_m~hFcscDpsVsmhE}ygAcirFzmWo`aAxvZ}rk@nujBqlxBnnd@ui_@|gvBitzAf|fA_epD~qt@whmAjnnA}ejDutKofpIpchAc}sDgduBivzBkB}aJw_{@aeoAwgGmqh@cuzBkneCsvqAmxjAhjRmhh@t{jAgh}BwfeC_v}AhcXubhCmv`GhbKg~aBuo`CouVwd~CmstEitlHrUawa@wux@bjJyz{AguoAmpEacg@oxnAwraI{_z@mzwBrvgAkt}B~hQ"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Southwest Harvey Milk Street",
+     "distance": 1.073842937,
+     "location": [
+      -122.674189,
+      45.520256
+     ]
+    },
+    {
+     "name": "",
+     "distance": 11.02070269,
+     "location": [
+      -122.33004,
+      47.603734
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/-0.127765,51.507446;-74.006015,40.712728?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 2149222.1,
+     "duration": 100665.7,
+     "geometry": "itwfaBluxFdog]~diq@jdcrA`zog@|z}g@i}ng@vkcG|s_QjawHlkvFdblT__qCfbmN|q|U|_pl@{cj@bl|o@sbhb@vgoJqxen@zhwb@brrUdmin@_p{MvhoSrs}Wrh_Nw_b@jt`j@lmaXj|sTffj]vpmBfsje@xxdb@`um^d}zk@zqj_Bflxy@~ysdAnkaY`y}x@njVhi|g@x~dT~taPxuwUhfVhsdQzxlQ|xpCh_eq@bjrb@xbtX`||IdwsL}r|Bv_yL"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Charing Cross",
+     "distance": 12.00427923,
+     "location": [
+      -0.127847,
+      51.507541
+     ]
+    },
+    {
+     "name": "",
+     "distance": 5534804.148,
+     "location": [
+      -9.497727,
+      38.78069
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/-0.127765,51.507446;-74.006015,40.712728?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 1950073.1,
+     "duration": 319166.4,
+     "geometry": "ymwfaB|oxFfymRhbbj@f{nf@jb|Tn~v{B`~a`GnwvvEshroAvf|yA}mlS~}{ElhkRxo|Rzfi@bzqOxam`@tsqGwsUta|_C|ycyB`upcA|mmyCc{o@~`yT"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 1.084459721,
+     "location": [
+      -0.127759,
+      51.507437
+     ]
+    },
+    {
+     "name": "",
+     "distance": 5503034.968,
+     "location": [
+      -9.514646,
+      39.411141
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-0.127765,51.507446;-74.006015,40.712728?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 2087098.1,
+     "duration": 1608513.6,
+     "geometry": "ymwfaB|oxFr`fg@m{nFrcyv@}d_bAvuliCffuShhtjAzve]bnoiCdxu}A|t_g@h~jJ|rrtAnefeDx~|~@f~x`Azh_VhlhwAbbwt@dhukA~l~Pfb~f@jwiDtbmt@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 1.084459721,
+     "location": [
+      -0.127759,
+      51.507437
+     ]
+    },
+    {
+     "name": "",
+     "distance": 5503034.968,
+     "location": [
+      -9.514646,
+      39.411141
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/-157.855676,21.304547;-118.242768,34.053692?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 400,
+  "body": {
+   "code": "NoRoute",
+   "message": "Impossible route between points"
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/-157.855676,21.304547;-118.242768,34.053692?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 400,
+  "body": {
+   "code": "NoRoute",
+   "message": "Impossible route between points"
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-157.855676,21.304547;-118.242768,34.053692?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 400,
+  "body": {
+   "code": "NoRoute",
+   "message": "Impossible route between points"
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/6.959974,50.938361;6.776314,51.225402?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 40551.8,
+     "duration": 2244.9,
+     "geometry": "oi`d`ByfwgLhnE`~Ie{QvVufEz{c@ofDykDqc|@fvt@s{_B~|`CuahAv`Y{ru@hus@u{u@roLkbs@`qkAarHsHgvYm_c@acYpWifNkiIciJvcHcoz@wfBxkCbP"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Bürgerstraße",
+     "distance": 55.88234161,
+     "location": [
+      6.959229,
+      50.938536
+     ]
+    },
+    {
+     "name": "Heinrich-Heine-Allee",
+     "distance": 42.60774851,
+     "location": [
+      6.776811,
+      51.225624
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/6.959974,50.938361;6.776314,51.225402?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 49974.1,
+     "duration": 4636.5,
+     "geometry": "cd`d`BotxgLuwYw{O}iZebk@siS|tBczOxzi@evTvxLpwA|d\\iqD|mOkrw@psq@moGanMyvJn}Ec}Jld^}zl@|n|@teVllYnhH`sW}jUhni@}~VpcAusKzsPi_Hw|Awe^deYgcSseo@eilAlp`Aul[lmm@uoL_gRgoe@qsD{cOfcLoz@|a\\{mYioI_WkiJifSw~P"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Alter Markt",
+     "distance": 9.949780402,
+     "location": [
+      6.95996,
+      50.93845
+     ]
+    },
+    {
+     "name": "Heinrich-Heine-Platz",
+     "distance": 8.121738914,
+     "location": [
+      6.776313,
+      51.225475
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/6.959974,50.938361;6.776314,51.225402?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 41932.9,
+     "duration": 33473.1,
+     "geometry": "cd`d`BotxgL{`r@bvVowi@n`v@kgi@fd`@uk[w}KqdPhoWq~_@ssm@w}F`kLmsHszGaw[z`r@qyBsyDkuP|rN_nEyrEabZztJuvVg|F{hHf`PsloAvbg@gna@xxs@csWv_Aiig@tw_@uaJdbMuoSfn{@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Alter Markt",
+     "distance": 9.949780402,
+     "location": [
+      6.95996,
+      50.93845
+     ]
+    },
+    {
+     "name": "Heinrich-Heine-Platz",
+     "distance": 8.121738914,
+     "location": [
+      6.776313,
+      51.225475
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/8.541042,47.374449;7.452175,46.948474?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 121770.3,
+     "duration": 5428.3,
+     "geometry": "afojyAcvhhOkzOdsFeyM`dW}gFdqeAce]rthAwjAxme@ylQbim@alFjdq@o}Xzf_Aes^xs[ze@ldj@k}J~`Nyh@d}N~sD|yg@vpSbfu@vge@phWz{t@`a_AhbTdebDdv_@~nf@v`S`dy@rzjApe`B{eA|iiAl{Dfrg@jv^fxkAezOpf}@ngF|hcBmoC~mbA~ak@plcCtjNzcZxrg@ru]zyYpc}Azdu@ndfBnk{Ary\\bnl@qgCb{aAbbYnj`A`xInqb@|xZtm[nlr@jxc@ngLttSxtr@j}`@nzO|y\\vyi@|gd@_mAnkb@z|PdFn_O"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Uraniastrasse",
+     "distance": 0,
+     "location": [
+      8.541042,
+      47.374449
+     ]
+    },
+    {
+     "name": "Rathausplatz",
+     "distance": 7.05360125,
+     "location": [
+      7.452164,
+      46.948537
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/8.541042,47.374449;7.452175,46.948474?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 121396.5,
+     "duration": 25839.6,
+     "geometry": "afojyAcvhhO}mXbo]g{Vrg}AwwC`gmAdwNnqg@bYxtWlbPj_MwrAjoGdjH|GgrBvvHfwOdnQpaQxoi@tvSlhGn`GpnTbePbmJpzHutCnqO`_O|l\\b_Bv{`@dii@xoc@m{EwFncRlrNxiLd[tsgA`kH`dQzya@dnRj~A`zZ|vSr}D~ob@|wq@zuPjqAjc@|z]n~j@bu~@bUl|P~qDas@vvKr`]wgAzlYdcQzcm@gu@fa{@xwVnp]nkHx~_ApzL|sCkx@nuMnfIxnA{wExy^n~H|ca@rWhobAprPjx_@mHd`i@h|Hdx\\hkNxoHliBzzs@dbb@|rq@xrExn~@`mMzrm@nnL~_W|fUtdLow@jht@nxUr~VfwAvub@}zI~|n@l`Xrla@{qDh~QxkUdfLxrT~xcA`jFahCh~RdfQrbAvcRncWn_p@byAfpc@dsX|ka@dfT~m~@pgh@lu[fzFkaBrGv`O"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Uraniastrasse",
+     "distance": 0,
+     "location": [
+      8.541042,
+      47.374449
+     ]
+    },
+    {
+     "name": "Rathausplatz",
+     "distance": 7.05360125,
+     "location": [
+      7.452164,
+      46.948537
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/8.541042,47.374449;7.452175,46.948474?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 116171.8,
+     "duration": 94498.5,
+     "geometry": "afojyAcvhhO`yMrm}AwtFjik@xjStcWrlj@dngCjghBfpcAzaOng^j|r@zeY|eUd{fA~vX|gm@_oDlze@rqC~`Zh|QhdNg|CdjZ|gSzeO~vJdmhAv_d@zgk@p}T|os@~{@z~b@nqL~nXueGb~YrbFv`e@fpQv~Sx_Jdkc@`kWxg`@bg[vdNx|Fxm]piVfbYlcUjxgB|vh@psl@rwHp}Y~jc@lmVufEl`Vt~FddNtfMx`pBpsYnpv@bpFvxf@h}PvfM_Mb~PjsMhda@qLla[tx`@p`jAaGpmYpmo@pawBlxT|}TrbClbd@}{HfpR_dDjxr@j~UdlhB"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Uraniastrasse",
+     "distance": 0,
+     "location": [
+      8.541042,
+      47.374449
+     ]
+    },
+    {
+     "name": "Rathausplatz",
+     "distance": 7.05360125,
+     "location": [
+      7.452164,
+      46.948537
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/4.269680,52.074946;4.892453,52.373080?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 68796.3,
+     "duration": 3760.3,
+     "geometry": "axkibB_~qcGog\\wwrAn{_@sjy@p~Ru`dA}o~C}nkG_aVctz@gh]}|l@olX{hz@epeAoy|@}huCm|tEy}k@wgb@gvKuf`Ay_Tinm@eO}hcCzwRgsx@akNkwy@sb]bqx@yb^d{Q`UnoSeeJz_@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Valkenboskade",
+     "distance": 10.33178938,
+     "location": [
+      4.269552,
+      52.074897
+     ]
+    },
+    {
+     "name": "Dam",
+     "distance": 53.02348588,
+     "location": [
+      4.893192,
+      52.37293
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/4.269680,52.074946;4.892453,52.373080?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 61740.8,
+     "duration": 15702.8,
+     "geometry": "axkibB_~qcGaqPutk@kaG_bC_qIc~d@yxE~jCsxRkro@_jo@gikAtu@_xQabSsjZf_Co_GgiEe_Tmu`@i{{@y_F_zb@qxPamIiir@ebeAg_`@shSskPubhAnfFaiEccKsj_@n\\om`@wuMwUqcfFmlkIjfDgcJ}xVseb@orJ{ss@svJioUrzGy{b@cpFqjcB"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Valkenboskade",
+     "distance": 10.33178938,
+     "location": [
+      4.269552,
+      52.074897
+     ]
+    },
+    {
+     "name": "Dam",
+     "distance": 17.05859311,
+     "location": [
+      4.892231,
+      52.373151
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/4.269680,52.074946;4.892453,52.373080?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 60529.4,
+     "duration": 48540.9,
+     "geometry": "axkibB_~qcGgrBqu_@mbj@q|rByzxAu|kC{xk@gn`BajL_nF}}m@gf`Ag_`@shSskPubhAxuH{`Hiz\\qobA}tdF}tgIjeCisKodI_hZvdDyeOgfJupu@auIczLe\\gxeAi~Ogm}@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "Valkenboskade",
+     "distance": 10.33178938,
+     "location": [
+      4.269552,
+      52.074897
+     ]
+    },
+    {
+     "name": "Dam",
+     "distance": 17.05859311,
+     "location": [
+      4.892231,
+      52.373151
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/11.575382,48.137108;13.395131,52.517389?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 585457.1,
+     "duration": 21207.8,
+     "geometry": "{a`yzAqcnaUokoFqslCkzgEdsdBamaLziDyvqIzoeGywuIy{N}vqH|vxIek`SlgtD}i`KsxqIeokB}f}DielCg||As~lEn|SqdtBmi_E_czHs~]ua|BoriFuslHualC{edFlx|AutoAshmAuefGlrw@gr`Lq~jFy`tHzovByrxAcb{C}jdGgmyAyfhLw_wLgqqWghjAoe~KkgpM}ssM{wsXkdnDyqbA{`T}ebI{|gKkdyJs}]y|fF"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 55.78640934,
+     "location": [
+      11.574857,
+      48.13675
+     ]
+    },
+    {
+     "name": "Unter den Linden",
+     "distance": 0.5542589892,
+     "location": [
+      13.395139,
+      52.51739
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/11.575382,48.137108;13.395131,52.517389?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 716748.1,
+     "duration": 100243.8,
+     "geometry": "cx`yzA_eoaUueyEgwt@e~tDzv{@wpw@n}bBgqlExuTuh~Dnj{LajnDe`p@ya{@ckxAlm]_{hBikhAyabA{oyD`}Zw_TimaAa|fEhqJiekDev{AukfE~{vBo{qFq~d@epqDbbkO}{lCpawColwCjid@q`CxteAi~|Dhi`CcndDgdtC}e}AxfO_hbKfq_HemiFwr_LefoC_reAomZkpgCwrrEakgDiabC_`}G_arFoo`CgdvCs`|J{ivBo{u@{y`CqpxE}{NgndDejjByegE_vyBuhjAmavGdxWs_aBvbnDytmDsqDerh@elxHiafHukfIdje@}cjBot{Gbyb@k|eCqkqCextAn{Y{j|Gar~Hkx~IashBmnj@`~qAcotCc}{AqedP_ijP{_xHcckEidMwv}DayjCqswCw`t@sbaE_kaE_snD"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 0.7769553847,
+     "location": [
+      11.575392,
+      48.137106
+     ]
+    },
+    {
+     "name": "Unter den Linden",
+     "distance": 0.5542589892,
+     "location": [
+      13.395139,
+      52.51739
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/11.575382,48.137108;13.395131,52.517389?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 600066.3,
+     "duration": 486539,
+     "geometry": "cx`yzA_eoaUsguFwd|BoreEj}oBollEwdgA}zlFrx_Ba}`FwolBwuzFfu~@aycF}m}@ckkCxfwAoyeGqbaDargWxvO_qgIunrC{s~BldU_gdByflB_uwCb~m@ujpI}vjAqf{QcyqIcqqH}fmLipzDwqe@}|{Eyy~HeuwOcpcHgfaE_stFeluScmgG{daNsoqIuhwIyb}AkvkHgywH{dgGme`Asv}Mwg|JapuCuxN"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 0.7769553847,
+     "location": [
+      11.575392,
+      48.137106
+     ]
+    },
+    {
+     "name": "Unter den Linden",
+     "distance": 0.5542589892,
+     "location": [
+      13.395139,
+      52.51739
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/-87.635961,41.878738;-87.623096,41.898881?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 3635.6,
+     "duration": 424.5,
+     "geometry": "w~`{nAz`|cfDgq@tN_yKe@sw@aoAqB{h@|dAa@m@kjLacLzHaCiwFk`LyBSyz@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 51.40000557,
+     "location": [
+      -87.63651,
+      41.878524
+     ]
+    },
+    {
+     "name": "East Delaware Place",
+     "distance": 38.6570259,
+     "location": [
+      -87.623103,
+      41.899229
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/-87.635961,41.878738;-87.623096,41.898881?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 3374.7,
+     "duration": 990.5,
+     "geometry": "{ta{nAr{{cfDBpI}WxF{lI~FqsAuKis@gtA_@wfJ}_WrR{DwnJ|GwIn@{d@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 41.61526488,
+     "location": [
+      -87.636426,
+      41.878878
+     ]
+    },
+    {
+     "name": "",
+     "distance": 20.25296395,
+     "location": [
+      -87.623177,
+      41.899053
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-87.635961,41.878738;-87.623096,41.898881?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 3297.2,
+     "duration": 2640.1,
+     "geometry": "{ta{nAr{{cfDBpIyKd@{vJlGas@yH}p@wpAa@a~IkODA{Gqx@^o@gJ|GGq@k~@uVkFhBc\\qF}^kGdCeB}Ouv@w\\uKoi@dBeUgLc`AeIyFcrJxG_@w[adDiFkC{Nc`@Tr@a_@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 41.61526488,
+     "location": [
+      -87.636426,
+      41.878878
+     ]
+    },
+    {
+     "name": "",
+     "distance": 20.25296395,
+     "location": [
+      -87.623177,
+      41.899053
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-car/route/v1/driving/-73.985659,40.748442;-74.011826,40.707124?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 5924.8,
+     "duration": 871.7,
+     "geometry": "geavlA|tvblCciCvdI~yYtpRz|Lt}FbzTzuBfsG~xEbqAutDrhI`vG"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "West 33rd Street",
+     "distance": 39.4477178,
+     "location": [
+      -73.985887,
+      40.748132
+     ]
+    },
+    {
+     "name": "Broadway",
+     "distance": 30.58708065,
+     "location": [
+      -74.012133,
+      40.70727
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-bike/route/v1/driving/-73.985659,40.748442;-74.011826,40.707124?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 5511.4,
+     "duration": 1661.7,
+     "geometry": "{havlAdrvblChU_t@~tXjwQtzA}xEj}AjV`zn@dag@"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 32.01197039,
+     "location": [
+      -73.985843,
+      40.74819
+     ]
+    },
+    {
+     "name": "",
+     "distance": 17.56602912,
+     "location": [
+      -74.012003,
+      40.707207
+     ]
+    }
+   ]
+  }
+ },
+ "https://routing.openstreetmap.de/routed-foot/route/v1/driving/-73.985659,40.748442;-74.011826,40.707124?overview=simplified&geometries=polyline6&steps=false&alternatives=false": {
+  "status": 200,
+  "body": {
+   "code": "Ok",
+   "routes": [
+    {
+     "distance": 5276.2,
+     "duration": 4220.6,
+     "geometry": "{havlAdrvblCvQsk@|~HnrElbJxhBdkA~y@zj@`@~MsV`gEfr@|pk@ntd@fiBbdA"
+    }
+   ],
+   "waypoints": [
+    {
+     "name": "",
+     "distance": 32.01197039,
+     "location": [
+      -73.985843,
+      40.74819
+     ]
+    },
+    {
+     "name": "",
+     "distance": 17.56602912,
+     "location": [
+      -74.012003,
+      40.707207
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+  "navigation": {
+    "name": "Navigation",
+    "description": "Affiche une carte avec les temps et distances en voiture, à vélo, à pied et en avion (estimés) entre deux lieux, pour des recherches comme « new york to philadelphia » ou « directions from san francisco to los angeles ». Utilise les données OpenStreetMap.",
+    "modes": {
+      "car": "Voiture",
+      "bike": "Vélo",
+      "foot": "À pied",
+      "plane": "Avion"
+    },
+    "labels": {
+      "modes": "Mode de transport",
+      "map": "Carte de l’itinéraire",
+      "loading": "Chargement de l’itinéraire…",
+      "loadingMap": "Chargement de la carte…",
+      "mapUnavailable": "Carte indisponible",
+      "openOsm": "Ouvrir dans OpenStreetMap",
+      "newTab": "S’ouvre dans un nouvel onglet",
+      "fixMap": "Corriger la carte",
+      "routingBy": "Itinéraire : {name}",
+      "geocodingBy": "Lieux : {name}",
+      "unavailable": "—",
+      "unavailableNow": "Les temps de trajet sont indisponibles pour le moment. Distance à vol d’oiseau : {distance}.",
+      "noRoute": "Aucun itinéraire routier trouvé. Distance à vol d’oiseau : {distance}.",
+      "flightNote": "Aucun itinéraire routier trouvé. Le temps de vol est une estimation pour un vol direct.",
+      "flightEstimate": "Durée estimée d’un vol direct, pas un horaire.",
+      "yourLocation": "Votre position",
+      "ferry": "Comprend un ferry"
+    },
+    "locate": {
+      "finding": "Recherche de votre position…",
+      "denied": "Autorisez l’accès à votre position pour ce site dans votre navigateur, puis réessayez.",
+      "unavailable": "Votre position n’est pas disponible. Vérifiez que les services de localisation sont activés, puis réessayez.",
+      "insecure": "Votre navigateur ne partage votre position qu’avec les sites en connexion sécurisée (https).",
+      "failed": "Le trajet depuis votre position n’a pas pu être chargé.",
+      "retry": "Réessayer"
+    },
+    "settings": {
+      "geocoder": {
+        "label": "Géocodeur",
+        "description": "Service qui trouve les lieux, tous deux basés sur les données OpenStreetMap. Seuls les noms de lieux sont envoyés. Le serveur public Nominatim autorise une requête par seconde pour l’ensemble des visiteurs."
+      },
+      "geocoderUrl": {
+        "label": "Adresse du géocodeur",
+        "description": "Laisser vide pour utiliser le serveur public du géocodeur choisi, ou saisir l’adresse de votre propre serveur Photon ou Nominatim.",
+        "placeholder": "https://photon.komoot.io"
+      },
+      "routerUrl": {
+        "label": "Adresse du calcul d’itinéraire",
+        "description": "Service d’itinéraire OSRM. {profile} devient car, bike ou foot. Sans {profile}, seuls les temps en voiture sont affichés. Par défaut, le serveur FOSSGIS utilisé par openstreetmap.org.",
+        "placeholder": "https://routing.openstreetmap.de/routed-{profile}/route/v1/driving"
+      },
+      "tileUrl": {
+        "label": "Adresse des tuiles",
+        "description": "Serveur de tuiles, avec {z}, {x} et {y}. Votre serveur degoog télécharge et met en cache les tuiles, les visiteurs ne le contactent jamais.",
+        "placeholder": "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+      },
+      "tileAttribution": {
+        "label": "Crédit de la carte",
+        "description": "Crédit affiché sous la carte. Conservez le crédit OpenStreetMap, exigé par sa licence."
+      },
+      "units": {
+        "label": "Unités",
+        "description": "Automatique utilise les miles pour les visiteurs dont la langue désigne un pays qui utilise les miles, comme les États-Unis."
+      },
+      "bareTriggers": {
+        "label": "Reconnaître les paires de lieux seules",
+        "description": "Affiche le panneau pour des recherches comme « new york to philadelphia ». Désactiver pour exiger un mot comme directions, distance ou how far."
+      },
+      "showMap": {
+        "label": "Afficher la carte",
+        "description": "Affiche une carte interactive de l’itinéraire. Désactiver pour n’afficher que les temps et les distances."
+      }
+    }
+  }
+}

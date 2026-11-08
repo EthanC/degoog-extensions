@@ -1,0 +1,5199 @@
+{
+ "https://photon.komoot.io/api/?q=new+york&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.0060152,
+       40.7127281
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 175905,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -95.3763155,
+       46.5180469
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 137749,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "New York Mills",
+      "county": "Otter Tail",
+      "state": "Minnesota",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -75.291367,
+       43.105495
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 175486,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "district",
+      "name": "New York Mills",
+      "city": "Whitestown",
+      "county": "Oneida",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9590532,
+       40.7814865
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2552485,
+      "osm_key": "place",
+      "osm_value": "county",
+      "type": "district",
+      "name": "New York County",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.0093129,
+       40.7856117
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 170706,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "West New York",
+      "county": "Hudson",
+      "state": "New Jersey",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -1.0745096,
+       53.991902
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 7235967,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "New Earswick",
+      "county": "York",
+      "state": "England",
+      "country": "United Kingdom",
+      "countrycode": "GB"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -76.7892135,
+       39.9016241
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 188876,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "New Salem",
+      "county": "York County",
+      "state": "Pennsylvania",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.7826363,
+       40.9115386
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 158846290,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "New Rochelle",
+      "county": "Westchester",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=philadelphia&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -75.1635262,
+       39.9527237
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 188022,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Philadelphia",
+      "county": "Philadelphia",
+      "state": "Pennsylvania",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -89.1153488,
+       32.7703841
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 5740653,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Philadelphia",
+      "county": "Neshoba",
+      "state": "Mississippi",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -75.708847,
+       44.154622
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 175996,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "district",
+      "name": "Philadelphia",
+      "city": "Philadelphia",
+      "county": "Jefferson",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -75.708847,
+       44.154622
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 13580683,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Philadelphia",
+      "county": "Jefferson",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -84.4038148,
+       35.6795198
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 197161,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Philadelphia",
+      "county": "Loudon",
+      "state": "Tennessee",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -85.8455351,
+       39.7814316
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 153461502,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Philadelphia",
+      "city": "Sugar Creek Township",
+      "county": "Hancock",
+      "state": "Indiana",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -90.1173394,
+       39.9239373
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 151393553,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Philadelphia",
+      "county": "Cass",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       13.8940957,
+       52.2531875
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 76834,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Philadelphia",
+      "county": "Oder-Spree",
+      "state": "Brandenburg",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=boston&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -71.0578303,
+       42.3588336
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2315704,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Boston",
+      "county": "Suffolk",
+      "state": "Massachusetts",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -0.0237985,
+       52.9776561
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2776224,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "district",
+      "name": "Boston",
+      "city": "Boston",
+      "county": "Lincolnshire",
+      "state": "England",
+      "country": "United Kingdom",
+      "countrycode": "GB"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -94.4196452,
+       33.4415086
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 151534347,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "district",
+      "name": "Boston",
+      "city": "New Boston",
+      "county": "Bowie",
+      "state": "Texas",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -0.0245638,
+       52.9746525
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 58553,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "Boston",
+      "county": "Lincolnshire",
+      "state": "England",
+      "country": "United Kingdom",
+      "countrycode": "GB"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -83.7898868,
+       30.7918613
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 119728,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Boston",
+      "county": "Thomas",
+      "state": "Georgia",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -78.7376213,
+       42.6289858
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 13642223,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Boston",
+      "county": "Erie County",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -79.8231024,
+       40.3120141
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 158291511,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "district",
+      "name": "Boston",
+      "city": "Elizabeth Township",
+      "county": "Allegheny",
+      "state": "Pennsylvania",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -84.8512012,
+       39.7415986
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 127372,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Boston",
+      "county": "Wayne",
+      "state": "Indiana",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=manhattan&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9855319,
+       40.7579554
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 8398124,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "Manhattan",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.9858863,
+       41.4225316
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 125780,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Manhattan",
+      "county": "Will County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -111.334081,
+       45.855369
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 142448,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Manhattan",
+      "county": "Gallatin",
+      "state": "Montana",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -117.0739503,
+       38.5386613
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 150973132,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Manhattan",
+      "county": "Nye",
+      "state": "Nevada",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -86.9275114,
+       39.5550444
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 153603710,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Manhattan",
+      "county": "Putnam",
+      "state": "Indiana",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -82.3187032,
+       27.5075391
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 153887694,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Manhattan",
+      "county": "Manatee",
+      "state": "Florida",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       15.2554485,
+       52.7636559
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 19311199,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "district",
+      "name": "Manhattan",
+      "city": "Gorzow",
+      "state": "Lubusz Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=portland%2C+oregon&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -122.674194,
+       45.5202471
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 186579,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Portland",
+      "county": "Multnomah",
+      "state": "Oregon",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -122.676439,
+       45.48825
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 7709227,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "South Portland",
+      "city": "Portland",
+      "county": "Multnomah",
+      "state": "Oregon",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -122.7208137,
+       45.4472815
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 7757951,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "West Portland Park",
+      "city": "Portland",
+      "county": "Multnomah",
+      "state": "Oregon",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=seattle&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -122.330062,
+       47.6038321
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 237385,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Seattle",
+      "county": "King",
+      "state": "Washington",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -122.3865166,
+       47.5709315
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 150970845,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "West Seattle",
+      "city": "Seattle",
+      "county": "King",
+      "state": "Washington",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -2.2763604,
+       54.0690631
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 7282586,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Settle",
+      "county": "North Yorkshire",
+      "state": "England",
+      "country": "United Kingdom",
+      "countrycode": "GB"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -86.2144311,
+       36.8694885
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 153351551,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Settle",
+      "county": "Allen",
+      "state": "Kentucky",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -85.1688255,
+       32.2973697
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 153808899,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Seale",
+      "county": "Russell",
+      "state": "Alabama",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       20.9973409,
+       42.0548694
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 6928761,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Setole",
+      "country": "North Macedonia",
+      "countrycode": "MK"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       27.6291667,
+       -33.1977778
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 262715874,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Seavale",
+      "county": "Buffalo City Metropolitan Municipality",
+      "state": "Eastern Cape",
+      "country": "South Africa",
+      "countrycode": "ZA"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       97.8618393,
+       15.3615393
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 12985082654,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Set Twe",
+      "county": "Ye District",
+      "state": "Mon State",
+      "country": "Myanmar",
+      "countrycode": "MM"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=desktop&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -96.8570183,
+       32.5897831
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 6406330,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Dallas",
+      "state": "Texas",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -94.0085214,
+       41.5318591
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 129246,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Dallas",
+      "state": "Iowa",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -89.2278613,
+       37.8175506
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 125868,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Jackson",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -90.5539205,
+       38.1388113
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 141167,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Jefferson",
+      "state": "Missouri",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -84.0636407,
+       31.9548125
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 119722,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Sumter",
+      "state": "Georgia",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -91.1990204,
+       43.4230306
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 251364,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Vernon",
+      "state": "Wisconsin",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -85.2935812,
+       40.2469871
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 153633431,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Desoto",
+      "county": "Delaware",
+      "state": "Indiana",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=mobile&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -88.0437509,
+       30.6913462
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 254046,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Mobile",
+      "county": "Mobile",
+      "state": "Alabama",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -112.270457,
+       33.0579792
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3174331488,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "district",
+      "name": "Mobile",
+      "city": "Goodyear",
+      "county": "Maricopa",
+      "state": "Arizona",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       26.8613804,
+       -2.7149075
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 1156635622,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Mobile",
+      "county": "Pangi",
+      "state": "Maniema",
+      "country": "Democratic Republic of the Congo",
+      "countrycode": "CD"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       13.6757319,
+       12.2036881
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3440692119,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Mobile",
+      "city": "Mafa",
+      "state": "Borno",
+      "country": "Nigeria",
+      "countrycode": "NG"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -84.212268,
+       11.9833537
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 20295981,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Mobile",
+      "city": "El Rama",
+      "state": "South Caribbean Coast",
+      "country": "Nicaragua",
+      "countrycode": "NI"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -96.4111174,
+       32.9229732
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 6571658,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Mobile City",
+      "county": "Rockwall",
+      "state": "Texas",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -88.2077547,
+       30.6377064
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 19362296,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "district",
+      "name": "Mobile City Council District 6",
+      "city": "Mobile",
+      "county": "Mobile",
+      "state": "Alabama",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -88.0535385,
+       30.6172769
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 19362131,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "district",
+      "name": "Mobile City Council District 3",
+      "city": "Mobile",
+      "county": "Mobile",
+      "state": "Alabama",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=desktop&limit=8&lang=default&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -96.8570183,
+       32.5897831
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 6406330,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Dallas",
+      "state": "Texas",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -94.0085214,
+       41.5318591
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 129246,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Dallas",
+      "state": "Iowa",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -89.2278613,
+       37.8175506
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 125868,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Jackson",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -90.5539205,
+       38.1388113
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 141167,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Jefferson",
+      "state": "Missouri",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -84.0636407,
+       31.9548125
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 119722,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Sumter",
+      "state": "Georgia",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -91.1990204,
+       43.4230306
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 251364,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "De Soto",
+      "county": "Vernon",
+      "state": "Wisconsin",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -85.2935812,
+       40.2469871
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 153633431,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Desoto",
+      "county": "Delaware",
+      "state": "Indiana",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=london&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -0.1277653,
+       51.5074456
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 107775,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "district",
+      "name": "London",
+      "city": "Westminster",
+      "county": "Greater London",
+      "state": "England",
+      "country": "United Kingdom",
+      "countrycode": "GB"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -81.2496068,
+       42.9836747
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 7485368,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "London",
+      "county": "Southwestern Ontario",
+      "state": "Ontario",
+      "country": "Canada",
+      "countrycode": "CA"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -84.0835576,
+       37.1283343
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 130591,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "London",
+      "county": "Laurel",
+      "state": "Kentucky",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -83.448253,
+       39.8864493
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 182481,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "London",
+      "county": "Madison",
+      "state": "Ohio",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -119.4431785,
+       36.4760619
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 150938750,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "London",
+      "county": "Tulare",
+      "state": "California",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -81.3686944,
+       38.1943567
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 154301303,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "London",
+      "county": "Kanawha",
+      "state": "West Virginia",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -0.1624803,
+       51.5427966
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 51827,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "London Borough of Camden",
+      "county": "Greater London",
+      "state": "England",
+      "country": "United Kingdom",
+      "countrycode": "GB"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=honolulu&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -157.855676,
+       21.304547
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 119231,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Honolulu",
+      "county": "Honolulu",
+      "state": "Hawaii",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -77.2816255,
+       35.3629403
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 158622574,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Honolulu",
+      "county": "Craven",
+      "state": "North Carolina",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -157.7173915,
+       21.2891309
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 9372238525,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "district",
+      "name": "East Honolulu",
+      "city": "Honolulu",
+      "county": "Honolulu",
+      "state": "Hawaii",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       118.7877478,
+       32.0300827
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 14568036,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "Hongwulu",
+      "city": "Nanjing",
+      "state": "Jiangsu Province",
+      "country": "China",
+      "countrycode": "CN"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -75.9767407,
+       -9.4529406
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 9166347248,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Honolulo",
+      "city": "Mariano Dámaso Beraún",
+      "county": "Province of Leoncio Prado",
+      "state": "Department of Huánuco",
+      "country": "Peru",
+      "countrycode": "PE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       120.576604,
+       24.072758
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3655300063,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Hongluxue",
+      "city": "Changhua City",
+      "county": "Changhua County",
+      "country": "Taiwan",
+      "countrycode": "TW"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -5.1878606,
+       35.2828163
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 13605459120,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Honoulo",
+      "city": "Tassift ⵜⴰⵙⵉⴼⵜ تاسيفت",
+      "county": "Cercle de Bou Ahmed دائرة بو أحمد",
+      "state": "Tanger-Tétouan-Al Hoceïma",
+      "country": "Morocco",
+      "countrycode": "MA"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=los+angeles&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -118.2427676,
+       34.0536923
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 207359,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Los Angeles",
+      "county": "Los Angeles",
+      "state": "California",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -82.193962,
+       8.5241081
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 11025613,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "Los Angeles",
+      "county": "Gualaca",
+      "state": "Chiriquí",
+      "country": "Panama",
+      "countrycode": "PA"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -118.172015,
+       34.0239015
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 10953283,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "East Los Angeles",
+      "city": "Compton",
+      "county": "Los Angeles",
+      "state": "California",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -117.828119,
+       34.6124905
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 150943859,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Lake Los Angeles",
+      "county": "Los Angeles",
+      "state": "California",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -98.1981513,
+       19.0437975
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 245792117,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Puebla",
+      "county": "Municipio de Puebla",
+      "state": "Puebla",
+      "country": "Mexico",
+      "countrycode": "MX"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -6.4183979,
+       40.2480674
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 339953,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Torrecilla de los Ángeles",
+      "county": "Cáceres",
+      "state": "Extremadura",
+      "country": "Spain",
+      "countrycode": "ES"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -72.351686,
+       -37.4707455
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1658515,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Los Ángeles",
+      "county": "Provincia de Bío-Bío",
+      "state": "Biobío Region",
+      "country": "Chile",
+      "countrycode": "CL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -113.561039,
+       28.9494508
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3071970537,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Bahía de los Ángeles",
+      "county": "Municipio de San Quintín",
+      "state": "Baja California",
+      "country": "Mexico",
+      "countrycode": "MX"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=honolulu&limit=8&lang=default&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -157.855676,
+       21.304547
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 119231,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Honolulu",
+      "county": "Honolulu",
+      "state": "Hawaii",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -77.2816255,
+       35.3629403
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 158622574,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Honolulu",
+      "county": "Craven",
+      "state": "North Carolina",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -157.7173915,
+       21.2891309
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 9372238525,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "district",
+      "name": "East Honolulu",
+      "city": "Honolulu",
+      "county": "Honolulu",
+      "state": "Hawaii",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       118.7877478,
+       32.0300827
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 14568036,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "洪武路街道",
+      "city": "南京市",
+      "state": "江苏省",
+      "country": "中国",
+      "countrycode": "CN"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -75.9767407,
+       -9.4529406
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 9166347248,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Honolulo",
+      "city": "Mariano Dámaso Beraún",
+      "county": "Leoncio Prado",
+      "state": "Huánuco",
+      "country": "Perú",
+      "countrycode": "PE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       120.576604,
+       24.072758
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3655300063,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "烘爐穴",
+      "city": "彰化市",
+      "county": "彰化縣",
+      "country": "臺灣",
+      "countrycode": "TW"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -5.1878606,
+       35.2828163
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 13605459120,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Honoulo",
+      "city": "Tassift ⵜⴰⵙⵉⴼⵜ تاسيفت",
+      "county": "Cercle de Bou Ahmed دائرة بو أحمد",
+      "state": "Tanger-Tétouan-Al Hoceïma ⵟⴰⵏⵊⴰ ⵜⵉⵟⵟⴰⵡⵉⵏ ⵍⵃⵓⵙⵉⵎⴰ طنجة تطوان الحسيمة",
+      "country": "Maroc ⵍⵎⵖⵔⵉⴱ المغرب",
+      "countrycode": "MA"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=k%C3%B6ln&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.959974,
+       50.938361
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 62578,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Cologne",
+      "state": "North Rhine-Westphalia",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       21.9312439,
+       53.4109383
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2805567,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Kolno",
+      "county": "Kolno County",
+      "state": "Podlachian Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.35976,
+       53.35478
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 692611748,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "Wałcz County",
+      "state": "West Pomeranian Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       15.95688,
+       52.59492
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 692613091,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "Międzychód County",
+      "state": "Greater Poland Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       20.9946811,
+       53.9970085
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31523623,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "Olsztyn County",
+      "state": "Warmian-Masurian Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       21.3623361,
+       52.3191522
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 13199596,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "Wołomin County",
+      "state": "Masovian Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       18.1024,
+       52.22327
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31621488,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "Konin County",
+      "state": "Greater Poland Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       18.5020843,
+       53.3863877
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31588690,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "Chełmno County",
+      "state": "Kuyavian-Pomeranian Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=d%C3%BCsseldorf&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.7763137,
+       51.2254018
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 62539,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Dusseldorf",
+      "state": "North Rhine-Westphalia",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.6362897,
+       49.9737601
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1152662,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Dudeldorf",
+      "county": "Eifelkreis Bitburg-Prüm",
+      "state": "Rhineland-Palatinate",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       24.3288233,
+       46.3304169
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 460364600,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "district",
+      "name": "Seuca",
+      "city": "Gănești",
+      "county": "Mureș",
+      "country": "Romania",
+      "countrycode": "RO"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       12.9427561,
+       48.5261427
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 635059212,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Dummeldorf",
+      "city": "Johanniskirchen",
+      "county": "Landkreis Rottal-Inn",
+      "state": "Bavaria",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=k%C3%B6ln&limit=8&lang=default&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.959974,
+       50.938361
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 62578,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Köln",
+      "state": "Nordrhein-Westfalen",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       21.9312439,
+       53.4109383
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2805567,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat kolneński",
+      "state": "województwo podlaskie",
+      "country": "Polska",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.35976,
+       53.35478
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 692611748,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat wałecki",
+      "state": "województwo zachodniopomorskie",
+      "country": "Polska",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       15.95688,
+       52.59492
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 692613091,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat międzychodzki",
+      "state": "województwo wielkopolskie",
+      "country": "Polska",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       20.9946811,
+       53.9970085
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31523623,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat olsztyński",
+      "state": "województwo warmińsko-mazurskie",
+      "country": "Polska",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       21.3623361,
+       52.3191522
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 13199596,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat wołomiński",
+      "state": "województwo mazowieckie",
+      "country": "Polska",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       18.1024,
+       52.22327
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31621488,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat koniński",
+      "state": "województwo wielkopolskie",
+      "country": "Polska",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       18.5020843,
+       53.3863877
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31588690,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat chełmiński",
+      "state": "województwo kujawsko-pomorskie",
+      "country": "Polska",
+      "countrycode": "PL"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=z%C3%BCrich&limit=8&lang=fr&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       8.5410422,
+       47.3744489
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1682248,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Zurich",
+      "county": "District de Zurich",
+      "state": "Zurich",
+      "country": "Suisse",
+      "countrycode": "CH"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.2698962,
+       58.311923
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 7458956134,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Zürich",
+      "city": "Åtvidabergs kommun",
+      "county": "Comté d'Östergötland",
+      "country": "Suède",
+      "countrycode": "SE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       5.3929759,
+       53.1117662
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2656651,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Zurich",
+      "state": "Frise",
+      "country": "Pays-Bas",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       2.3059586,
+       36.5424695
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2312607,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Sidi Amar",
+      "county": "Daïra Sidi Amar",
+      "state": "Tipaza",
+      "country": "Algérie",
+      "countrycode": "DZ"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -109.0304432,
+       48.5844436
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 151369534,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Zurich",
+      "county": "Blaine",
+      "state": "Montana",
+      "country": "États-Unis d'Amérique",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -81.624703,
+       43.421133
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 309309558,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "district",
+      "name": "Zurich",
+      "city": "Bluewater",
+      "county": "Huron",
+      "state": "Ontario",
+      "country": "Canada",
+      "countrycode": "CA"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -77.0433046,
+       43.15062
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 158380612,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Zurich",
+      "city": "Arcadia",
+      "county": "Wayne",
+      "state": "New York",
+      "country": "États-Unis d'Amérique",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=bern&limit=8&lang=fr&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       7.4521749,
+       46.9484742
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1682378,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Berne",
+      "county": "Arrondissement administratif de Berne-Mittelland",
+      "state": "Berne",
+      "country": "Suisse",
+      "countrycode": "CH"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -3.3914196,
+       47.9933577
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 111487,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berné",
+      "county": "Morbihan",
+      "state": "Bretagne",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       2.6710916,
+       50.2659837
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1141666,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berneville",
+      "county": "Pas-de-Calais",
+      "state": "Hauts-de-France",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       1.77285,
+       50.5546
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2674666,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Bernieulles",
+      "county": "Pas-de-Calais",
+      "state": "Hauts-de-France",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       2.1643934,
+       50.1323514
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 3247678,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Bernaville",
+      "county": "Somme",
+      "state": "Hauts-de-France",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       3.137,
+       49.4104
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2951128,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berny-Rivière",
+      "county": "Aisne",
+      "state": "Hauts-de-France",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -0.4234095,
+       49.3309161
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 138891,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Bernières-sur-Mer",
+      "county": "Calvados",
+      "state": "Normandie",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=bern&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       7.4521749,
+       46.9484742
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1682378,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Bern",
+      "county": "Bern-Mittelland administrative district",
+      "state": "Bern",
+      "country": "Switzerland",
+      "countrycode": "CH"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -3.3914196,
+       47.9933577
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 111487,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berné",
+      "county": "Morbihan",
+      "state": "Brittany",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       2.6710916,
+       50.2659837
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1141666,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berneville",
+      "county": "Pas-de-Calais",
+      "state": "Hauts-de-France",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       1.77285,
+       50.5546
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2674666,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Bernieulles",
+      "county": "Pas-de-Calais",
+      "state": "Hauts-de-France",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       2.1643934,
+       50.1323514
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 3247678,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Bernaville",
+      "county": "Somme",
+      "state": "Hauts-de-France",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       3.137,
+       49.4104
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2951128,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berny-Rivière",
+      "county": "Aisne",
+      "state": "Hauts-de-France",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -0.4234095,
+       49.3309161
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 138891,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Bernières-sur-Mer",
+      "county": "Calvados",
+      "state": "Normandy",
+      "country": "France",
+      "countrycode": "FR"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=the+hague&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       4.2696802,
+       52.0749456
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 192736,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "The Hague",
+      "state": "South Holland",
+      "country": "Netherlands",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       4.3113461,
+       52.0799838
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 192737,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "The Hague",
+      "state": "South Holland",
+      "country": "Netherlands",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -2.0596059,
+       53.4871456
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 1962014505,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "The Hague",
+      "city": "Tameside",
+      "county": "Greater Manchester",
+      "state": "England",
+      "country": "United Kingdom",
+      "countrycode": "GB"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=amsterdam&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       4.8924534,
+       52.3730796
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 271110,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Amsterdam",
+      "state": "North Holland",
+      "country": "Netherlands",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       4.8979755,
+       52.3745403
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 47811,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "Amsterdam",
+      "state": "North Holland",
+      "country": "Netherlands",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.1905821,
+       42.9362232
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 3143401,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Amsterdam",
+      "county": "Montgomery",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -94.5891216,
+       38.3497423
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 141705,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Amsterdam",
+      "county": "Bates",
+      "state": "Missouri",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -80.9228671,
+       40.4736758
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 183452,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Amsterdam",
+      "county": "Jefferson",
+      "state": "Ohio",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -75.1585076,
+       40.5876009
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 158251253,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Amsterdam",
+      "city": "Holland",
+      "county": "Hunterdon",
+      "state": "New Jersey",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -111.3199589,
+       45.7579842
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 150980815,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Amsterdam",
+      "county": "Gallatin",
+      "state": "Montana",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -120.5421392,
+       37.4302157
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 150981217,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Amsterdam",
+      "county": "Merced",
+      "state": "California",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=den+haag&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       4.2696802,
+       52.0749456
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 192736,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "The Hague",
+      "state": "South Holland",
+      "country": "Netherlands",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       4.3113461,
+       52.0799838
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 192737,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "The Hague",
+      "state": "South Holland",
+      "country": "Netherlands",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.1213091,
+       51.0789689
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 2342077721,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Haag",
+      "city": "Heinsberg",
+      "county": "Kreis Heinsberg",
+      "state": "North Rhine-Westphalia",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.0893539,
+       51.0911837
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 1439558950,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Haag",
+      "city": "Heinsberg",
+      "county": "Kreis Heinsberg",
+      "state": "North Rhine-Westphalia",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.4724667,
+       51.4152837
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 575173786,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Haag",
+      "city": "Kempen",
+      "county": "Kreis Viersen",
+      "state": "North Rhine-Westphalia",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=den+haag&limit=8&lang=default&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       4.2696802,
+       52.0749456
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 192736,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "Den Haag",
+      "state": "Zuid-Holland",
+      "country": "Nederland",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       4.3113461,
+       52.0799838
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 192737,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Den Haag",
+      "state": "Zuid-Holland",
+      "country": "Nederland",
+      "countrycode": "NL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.1213091,
+       51.0789689
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 2342077721,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Haag",
+      "city": "Heinsberg",
+      "county": "Kreis Heinsberg",
+      "state": "Nordrhein-Westfalen",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.0893539,
+       51.0911837
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 1439558950,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Haag",
+      "city": "Heinsberg",
+      "county": "Kreis Heinsberg",
+      "state": "Nordrhein-Westfalen",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.4724667,
+       51.4152837
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 575173786,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Haag",
+      "city": "Kempen",
+      "county": "Kreis Viersen",
+      "state": "Nordrhein-Westfalen",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=k%C3%B6ln&limit=8&lang=de&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.959974,
+       50.938361
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 62578,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Köln",
+      "state": "Nordrhein-Westfalen",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       21.9312439,
+       53.4109383
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 2805567,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat kolneński",
+      "state": "Woiwodschaft Podlachien",
+      "country": "Polen",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       16.35976,
+       53.35478
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 692611748,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Eckartsberge",
+      "county": "powiat wałecki",
+      "state": "Woiwodschaft Westpommern",
+      "country": "Polen",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       15.95688,
+       52.59492
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 692613091,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat międzychodzki",
+      "state": "Woiwodschaft Großpolen",
+      "country": "Polen",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       20.9946811,
+       53.9970085
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31523623,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Groß Köllen",
+      "county": "powiat olsztyński",
+      "state": "Woiwodschaft Ermland-Masuren",
+      "country": "Polen",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       21.3623361,
+       52.3191522
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 13199596,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat wołomiński",
+      "state": "Woiwodschaft Masowien",
+      "country": "Polen",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       18.1024,
+       52.22327
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31621488,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat koniński",
+      "state": "Woiwodschaft Großpolen",
+      "country": "Polen",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       18.5020843,
+       53.3863877
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 31588690,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Kolno",
+      "county": "powiat chełmiński",
+      "state": "Woiwodschaft Kujawien-Pommern",
+      "country": "Polen",
+      "countrycode": "PL"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=d%C3%BCsseldorf&limit=8&lang=de&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.7763137,
+       51.2254018
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 62539,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Düsseldorf",
+      "state": "Nordrhein-Westfalen",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       6.6362897,
+       49.9737601
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1152662,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Dudeldorf",
+      "county": "Eifelkreis Bitburg-Prüm",
+      "state": "Rheinland-Pfalz",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       24.3288233,
+       46.3304169
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 460364600,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "district",
+      "name": "Dunkeldorf",
+      "city": "Gănești",
+      "county": "Mieresch",
+      "country": "Rumänien",
+      "countrycode": "RO"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       12.9427561,
+       48.5261427
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 635059212,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Dummeldorf",
+      "city": "Johanniskirchen",
+      "county": "Landkreis Rottal-Inn",
+      "state": "Bayern",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=munich&limit=8&lang=de&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -98.832631,
+       48.669174
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 181652,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Munich",
+      "county": "Cavalier",
+      "state": "Nord-Dakota",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       11.5753822,
+       48.1371079
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 62428,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "München",
+      "state": "Bayern",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       21.1064299,
+       -10.7298247
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3021405825,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Munichoco",
+      "state": "Provinz Lunda Sul",
+      "country": "Angola",
+      "countrycode": "AO"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       15.1158931,
+       48.2961304
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 554889,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "Münichreith-Laimbach",
+      "county": "Bezirk Melk",
+      "state": "Niederösterreich",
+      "country": "Österreich",
+      "countrycode": "AT"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       11.6640782,
+       48.1231749
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 52747,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "Trudering",
+      "city": "München",
+      "state": "Bayern",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -5.0273381,
+       40.706948
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 346244,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Muñico",
+      "county": "Ávila",
+      "state": "Kastilien und León",
+      "country": "Spanien",
+      "countrycode": "ES"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       18.8091792,
+       49.8875947
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 5640610,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Mönnich",
+      "county": "powiat cieszyński",
+      "state": "Woiwodschaft Schlesien",
+      "country": "Polen",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -85.3865271,
+       40.1936892
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 127384,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Muncie",
+      "county": "Delaware",
+      "state": "Indiana",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=berlin&limit=8&lang=de&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       13.3951309,
+       52.5173885
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 62422,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Berlin",
+      "country": "Deutschland",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -71.1810703,
+       44.4696602
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 170184,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Berlin",
+      "county": "Coos",
+      "state": "New Hampshire",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -89.9031635,
+       39.7589387
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 126290,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berlin",
+      "county": "Sangamon",
+      "state": "Illinois",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -72.7456519,
+       41.621488
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 11042445,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Berlin",
+      "county": "Capitol Planning Region",
+      "state": "Connecticut",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -75.2188589,
+       38.324505
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 133689,
+      "osm_key": "place",
+      "osm_value": "town",
+      "type": "city",
+      "name": "Berlin",
+      "county": "Worcester",
+      "state": "Maryland",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -71.6372642,
+       42.3813665
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 1844156,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berlin",
+      "county": "Worcester County",
+      "state": "Massachusetts",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -98.4898183,
+       46.3785823
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 181615,
+      "osm_key": "place",
+      "osm_value": "hamlet",
+      "type": "district",
+      "name": "Berlin",
+      "county": "LaMoure",
+      "state": "Nord-Dakota",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.9290536,
+       39.7912262
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 170680,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Berlin",
+      "county": "Camden",
+      "state": "New Jersey",
+      "country": "Vereinigte Staaten von Amerika",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=munich&limit=8&lang=en&layer=city&layer=district": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       11.5753822,
+       48.1371079
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 62428,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Munich",
+      "state": "Bavaria",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -98.832631,
+       48.669174
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 181652,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Munich",
+      "county": "Cavalier",
+      "state": "North Dakota",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       21.1064299,
+       -10.7298247
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3021405825,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Munichoco",
+      "state": "Lunda Sul Province",
+      "country": "Angola",
+      "countrycode": "AO"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       11.6640782,
+       48.1231749
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 52747,
+      "osm_key": "place",
+      "osm_value": "suburb",
+      "type": "district",
+      "name": "Trudering",
+      "city": "Munich",
+      "state": "Bavaria",
+      "country": "Germany",
+      "countrycode": "DE"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       15.1158931,
+       48.2961304
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 554889,
+      "osm_key": "boundary",
+      "osm_value": "administrative",
+      "type": "city",
+      "name": "Münichreith-Laimbach",
+      "county": "Bezirk Melk",
+      "state": "Lower Austria",
+      "country": "Austria",
+      "countrycode": "AT"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -5.0273381,
+       40.706948
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 346244,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Muñico",
+      "county": "Ávila",
+      "state": "Castile and León",
+      "country": "Spain",
+      "countrycode": "ES"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       18.8091792,
+       49.8875947
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 5640610,
+      "osm_key": "place",
+      "osm_value": "village",
+      "type": "city",
+      "name": "Mnich",
+      "county": "Cieszyn County",
+      "state": "Silesian Voivodeship",
+      "country": "Poland",
+      "countrycode": "PL"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -85.3865271,
+       40.1936892
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 127384,
+      "osm_key": "place",
+      "osm_value": "city",
+      "type": "city",
+      "name": "Muncie",
+      "county": "Delaware",
+      "state": "Indiana",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=233+south+wacker+drive+chicago+il&limit=8&lang=en": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6359612,
+       41.878738
+      ]
+     },
+     "properties": {
+      "osm_type": "W",
+      "osm_id": 380868216,
+      "osm_key": "building",
+      "osm_value": "commercial",
+      "type": "house",
+      "name": "Willis Tower",
+      "housenumber": "233",
+      "street": "South Wacker Drive",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6358868,
+       41.8785046
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 2311635030,
+      "osm_key": "tourism",
+      "osm_value": "attraction",
+      "type": "house",
+      "name": "SkyDeck Chicago Willis Tower",
+      "housenumber": "233",
+      "street": "South Wacker Drive",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6359683,
+       41.878464
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 10945307449,
+      "osm_key": "amenity",
+      "osm_value": "restaurant",
+      "type": "house",
+      "name": "Sushi-san",
+      "housenumber": "233",
+      "street": "South Wacker Drive",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6356594,
+       41.8782183
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 9294100629,
+      "osm_key": "amenity",
+      "osm_value": "fast_food",
+      "type": "house",
+      "name": "Shake Shack",
+      "housenumber": "233",
+      "street": "South Wacker Drive",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6358885,
+       41.8785723
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 10945307446,
+      "osm_key": "amenity",
+      "osm_value": "events_venue",
+      "type": "house",
+      "name": "Convene",
+      "housenumber": "233",
+      "street": "South Wacker Drive",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6357641,
+       41.8784394
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 9294100631,
+      "osm_key": "amenity",
+      "osm_value": "fast_food",
+      "type": "house",
+      "name": "Do-Rite Donuts",
+      "housenumber": "233",
+      "street": "South Wacker Drive",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6358149,
+       41.8784593
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 10945307450,
+      "osm_key": "amenity",
+      "osm_value": "fast_food",
+      "type": "house",
+      "name": "Sweetgreen",
+      "housenumber": "233",
+      "street": "South Wacker Drive",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6360163,
+       41.8785288
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 10945307451,
+      "osm_key": "amenity",
+      "osm_value": "restaurant",
+      "type": "house",
+      "name": "Tortazo",
+      "housenumber": "233",
+      "street": "South Wacker Drive",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=875+north+michigan+avenue+chicago+il&limit=8&lang=en": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6230962,
+       41.8988813
+      ]
+     },
+     "properties": {
+      "osm_type": "W",
+      "osm_id": 31064573,
+      "osm_key": "building",
+      "osm_value": "commercial",
+      "type": "house",
+      "name": "875 N Michigan",
+      "housenumber": "875",
+      "street": "North Michigan Avenue",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6233704,
+       41.8985892
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 7110771815,
+      "osm_key": "office",
+      "osm_value": "diplomatic",
+      "type": "house",
+      "name": "Consulate General of Denmark",
+      "housenumber": "875",
+      "street": "North Michigan Avenue",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6226769,
+       41.8990406
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3660898204,
+      "osm_key": "amenity",
+      "osm_value": "bank",
+      "type": "house",
+      "name": "Chase",
+      "housenumber": "875",
+      "street": "North Michigan Avenue",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6238122,
+       41.8990947
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 6182287220,
+      "osm_key": "amenity",
+      "osm_value": "restaurant",
+      "type": "house",
+      "name": "Benihana",
+      "housenumber": "875",
+      "street": "North Michigan Avenue",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6229899,
+       41.899037
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 3660898205,
+      "osm_key": "shop",
+      "osm_value": "shoes",
+      "type": "house",
+      "name": "Hanig's Footwear",
+      "housenumber": "875",
+      "street": "North Michigan Avenue",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6235684,
+       41.898993
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 8176550752,
+      "osm_key": "shop",
+      "osm_value": "clothes",
+      "type": "house",
+      "name": "The North Face",
+      "housenumber": "875",
+      "street": "North Michigan Avenue",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6226356,
+       41.8988247
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 9876797519,
+      "osm_key": "amenity",
+      "osm_value": "post_office",
+      "type": "house",
+      "name": "John Hancock Post Office",
+      "housenumber": "875",
+      "street": "North Michigan Avenue",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -87.6233767,
+       41.8989657
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 11849709707,
+      "osm_key": "craft",
+      "osm_value": "junk_removal",
+      "type": "house",
+      "name": "Junk OnDemand",
+      "housenumber": "875",
+      "street": "North Michigan Avenue",
+      "city": "Chicago",
+      "county": "Cook County",
+      "state": "Illinois",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=350+5th+avenue+new+york&limit=8&lang=en": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9856589,
+       40.7484421
+      ]
+     },
+     "properties": {
+      "osm_type": "W",
+      "osm_id": 34633854,
+      "osm_key": "office",
+      "osm_value": "yes",
+      "type": "house",
+      "name": "Empire State Building",
+      "housenumber": "350",
+      "street": "5th Avenue",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9856903,
+       40.7484311
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 357606924,
+      "osm_key": "man_made",
+      "osm_value": "tower",
+      "type": "house",
+      "name": "WNEW-FM (New York)",
+      "housenumber": "350",
+      "street": "5th Avenue",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9856932,
+       40.7484357
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 357606935,
+      "osm_key": "man_made",
+      "osm_value": "tower",
+      "type": "house",
+      "name": "WCBS-FM (New York)",
+      "housenumber": "350",
+      "street": "5th Avenue",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9856963,
+       40.7484343
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 357606895,
+      "osm_key": "man_made",
+      "osm_value": "tower",
+      "type": "house",
+      "name": "WQXR-FM (New York)",
+      "housenumber": "350",
+      "street": "5th Avenue",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9856926,
+       40.7484398
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 357606910,
+      "osm_key": "man_made",
+      "osm_value": "tower",
+      "type": "house",
+      "name": "WFAN-FM (New York)",
+      "housenumber": "350",
+      "street": "5th Avenue",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9856942,
+       40.7484273
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 357606907,
+      "osm_key": "man_made",
+      "osm_value": "tower",
+      "type": "house",
+      "name": "WSKQ-FM (New York)",
+      "housenumber": "350",
+      "street": "5th Avenue",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9857001,
+       40.7484329
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 357606898,
+      "osm_key": "man_made",
+      "osm_value": "tower",
+      "type": "house",
+      "name": "WBLS-FM (New York)",
+      "housenumber": "350",
+      "street": "5th Avenue",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.9856997,
+       40.7484279
+      ]
+     },
+     "properties": {
+      "osm_type": "N",
+      "osm_id": 357606922,
+      "osm_key": "man_made",
+      "osm_value": "tower",
+      "type": "house",
+      "name": "WBAI-FM (New York)",
+      "housenumber": "350",
+      "street": "5th Avenue",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ },
+ "https://photon.komoot.io/api/?q=1+wall+street+new+york&limit=8&lang=en": {
+  "status": 200,
+  "body": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.0118265,
+       40.7071243
+      ]
+     },
+     "properties": {
+      "osm_type": "R",
+      "osm_id": 17894885,
+      "osm_key": "building",
+      "osm_value": "apartments",
+      "type": "house",
+      "name": "Bank of New York Building",
+      "housenumber": "1",
+      "street": "Wall Street",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.0107023,
+       40.7071385
+      ]
+     },
+     "properties": {
+      "osm_type": "W",
+      "osm_id": 1190266856,
+      "osm_key": "highway",
+      "osm_value": "pedestrian",
+      "type": "street",
+      "name": "Wall Street",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.0084337,
+       40.7058089
+      ]
+     },
+     "properties": {
+      "osm_type": "W",
+      "osm_id": 447018423,
+      "osm_key": "highway",
+      "osm_value": "residential",
+      "type": "street",
+      "name": "Wall Street",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.0095353,
+       40.7064001
+      ]
+     },
+     "properties": {
+      "osm_type": "W",
+      "osm_id": 1190266855,
+      "osm_key": "highway",
+      "osm_value": "pedestrian",
+      "type": "street",
+      "name": "Wall Street",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.0085547,
+       40.7052109
+      ]
+     },
+     "properties": {
+      "osm_type": "W",
+      "osm_id": 278076379,
+      "osm_key": "building",
+      "osm_value": "yes",
+      "type": "house",
+      "name": "New York Cocoa Exchange Building",
+      "housenumber": "1",
+      "street": "Pearl Street",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    },
+    {
+     "type": "Feature",
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.0091188,
+       40.706472
+      ]
+     },
+     "properties": {
+      "osm_type": "W",
+      "osm_id": 278069549,
+      "osm_key": "building",
+      "osm_value": "yes",
+      "type": "house",
+      "name": "Bank of New York Building",
+      "housenumber": "48",
+      "street": "Wall Street",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "countrycode": "US"
+     }
+    }
+   ]
+  }
+ }
+}

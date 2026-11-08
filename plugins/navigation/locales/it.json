@@ -1,0 +1,76 @@
+{
+  "navigation": {
+    "name": "Navigazione",
+    "description": "Mostra una mappa con tempi e distanze in auto, in bici, a piedi e in aereo (stimati) tra due luoghi, per ricerche come «new york to philadelphia» o «directions from san francisco to los angeles». Usa i dati di OpenStreetMap.",
+    "modes": {
+      "car": "Auto",
+      "bike": "Bici",
+      "foot": "A piedi",
+      "plane": "Aereo"
+    },
+    "labels": {
+      "modes": "Mezzo di trasporto",
+      "map": "Mappa del percorso",
+      "loading": "Caricamento delle indicazioni…",
+      "loadingMap": "Caricamento della mappa…",
+      "mapUnavailable": "Mappa non disponibile",
+      "openOsm": "Apri in OpenStreetMap",
+      "newTab": "Si apre in una nuova scheda",
+      "fixMap": "Correggi la mappa",
+      "routingBy": "Percorso: {name}",
+      "geocodingBy": "Luoghi: {name}",
+      "unavailable": "—",
+      "unavailableNow": "I tempi di viaggio non sono disponibili al momento. Distanza in linea d’aria: {distance}.",
+      "noRoute": "Nessun percorso stradale trovato. Distanza in linea d’aria: {distance}.",
+      "flightNote": "Nessun percorso stradale trovato. Il tempo di volo è una stima per un volo diretto.",
+      "flightEstimate": "Tempo stimato per un volo diretto, non un orario.",
+      "yourLocation": "La tua posizione",
+      "ferry": "Include un traghetto"
+    },
+    "locate": {
+      "finding": "Ricerca della tua posizione…",
+      "denied": "Consenti l’accesso alla posizione per questo sito nel browser, poi riprova.",
+      "unavailable": "La tua posizione non è disponibile. Controlla che i servizi di localizzazione siano attivi, poi riprova.",
+      "insecure": "Il browser condivide la tua posizione solo con siti su connessione sicura (https).",
+      "failed": "Non è stato possibile caricare il percorso dalla tua posizione.",
+      "retry": "Riprova"
+    },
+    "settings": {
+      "geocoder": {
+        "label": "Geocoder",
+        "description": "Servizio che trova i luoghi, entrambi basati sui dati di OpenStreetMap. Vengono inviati solo i nomi dei luoghi. Il server pubblico Nominatim consente una richiesta al secondo per tutti i visitatori insieme."
+      },
+      "geocoderUrl": {
+        "label": "Indirizzo del geocoder",
+        "description": "Lascia vuoto per usare il server pubblico del geocoder scelto, oppure inserisci l’indirizzo del tuo server Photon o Nominatim.",
+        "placeholder": "https://photon.komoot.io"
+      },
+      "routerUrl": {
+        "label": "Indirizzo del calcolo percorso",
+        "description": "Servizio di percorso OSRM. {profile} diventa car, bike o foot. Senza {profile} vengono mostrati solo i tempi in auto. Il predefinito è il server FOSSGIS usato da openstreetmap.org.",
+        "placeholder": "https://routing.openstreetmap.de/routed-{profile}/route/v1/driving"
+      },
+      "tileUrl": {
+        "label": "Indirizzo delle tessere",
+        "description": "Server di tessere della mappa, con {z}, {x} e {y}. Il tuo server degoog scarica e conserva le tessere, quindi i visitatori non lo contattano mai.",
+        "placeholder": "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+      },
+      "tileAttribution": {
+        "label": "Crediti della mappa",
+        "description": "Crediti mostrati sotto la mappa. Mantieni il credito di OpenStreetMap, richiesto dalla sua licenza."
+      },
+      "units": {
+        "label": "Unità",
+        "description": "Automatico usa le miglia per i visitatori la cui lingua indica un paese che usa le miglia, come gli Stati Uniti."
+      },
+      "bareTriggers": {
+        "label": "Riconosci le coppie di luoghi da sole",
+        "description": "Mostra il pannello per ricerche come «new york to philadelphia». Disattiva per richiedere una parola come directions, distance o how far."
+      },
+      "showMap": {
+        "label": "Mostra la mappa",
+        "description": "Mostra una mappa interattiva del percorso. Disattiva per mostrare solo tempi e distanze."
+      }
+    }
+  }
+}

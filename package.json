@@ -55,6 +55,14 @@
       "version": "1.1.0",
       "type": "slot",
       "minDegoogVersion": "1.1.0"
+    },
+    {
+      "path": "plugins/navigation",
+      "name": "Navigation",
+      "description": "Shows a map with driving, cycling, walking and estimated flight times and distances between two places, for searches such as “new york to philadelphia” or “directions from san francisco to los angeles”. Uses OpenStreetMap data.",
+      "version": "1.0.0",
+      "type": "slot",
+      "minDegoogVersion": "1.1.0"
     }
   ]
 }

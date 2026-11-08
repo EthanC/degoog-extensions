@@ -1,0 +1,76 @@
+{
+  "navigation": {
+    "name": "Navigation",
+    "description": "Shows a map with driving, cycling, walking and estimated flight times and distances between two places, for searches such as “new york to philadelphia” or “directions from san francisco to los angeles”. Uses OpenStreetMap data.",
+    "modes": {
+      "car": "Car",
+      "bike": "Bike",
+      "foot": "Walk",
+      "plane": "Flight"
+    },
+    "labels": {
+      "modes": "Travel mode",
+      "map": "Route map",
+      "loading": "Loading directions…",
+      "loadingMap": "Loading map…",
+      "mapUnavailable": "Map unavailable",
+      "openOsm": "Open in OpenStreetMap",
+      "newTab": "Opens in a new tab",
+      "fixMap": "Fix the map",
+      "routingBy": "Routing: {name}",
+      "geocodingBy": "Places: {name}",
+      "unavailable": "—",
+      "unavailableNow": "Travel times are unavailable right now. Straight-line distance: {distance}.",
+      "noRoute": "No road route found. Straight-line distance: {distance}.",
+      "flightNote": "No road route found. The flight time is an estimate for a direct flight.",
+      "flightEstimate": "Estimated time for a direct flight, not a timetable.",
+      "yourLocation": "Your location",
+      "ferry": "Includes a ferry"
+    },
+    "locate": {
+      "finding": "Finding your location…",
+      "denied": "Allow location access for this site in your browser, then try again.",
+      "unavailable": "Your location isn’t available. Check that location services are on, then try again.",
+      "insecure": "Your browser shares your location only with sites on a secure (https) connection.",
+      "failed": "The trip from your location couldn’t be loaded.",
+      "retry": "Try again"
+    },
+    "settings": {
+      "geocoder": {
+        "label": "Geocoder",
+        "description": "Service that finds the places, both built on OpenStreetMap data. Only the place names are sent. The public Nominatim server allows one request per second for all your visitors."
+      },
+      "geocoderUrl": {
+        "label": "Geocoder address",
+        "description": "Leave empty to use the public server of the geocoder above, or enter the address of your own Photon or Nominatim server.",
+        "placeholder": "https://photon.komoot.io"
+      },
+      "routerUrl": {
+        "label": "Routing address",
+        "description": "OSRM route service. {profile} becomes car, bike or foot. Without {profile}, only driving times are shown. The default is the FOSSGIS server used by openstreetmap.org.",
+        "placeholder": "https://routing.openstreetmap.de/routed-{profile}/route/v1/driving"
+      },
+      "tileUrl": {
+        "label": "Map tiles address",
+        "description": "Map tile server, with {z}, {x} and {y}. Your degoog server downloads and caches the tiles, so visitors never contact it.",
+        "placeholder": "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+      },
+      "tileAttribution": {
+        "label": "Map credit",
+        "description": "Credit shown under the map. Keep the OpenStreetMap credit, which its licence requires."
+      },
+      "units": {
+        "label": "Units",
+        "description": "Automatic uses miles for visitors whose language names a country that uses miles, such as the United States."
+      },
+      "bareTriggers": {
+        "label": "Match place pairs on their own",
+        "description": "Show a panel for searches such as “new york to philadelphia”. Turn off to need a word such as directions, distance or how far."
+      },
+      "showMap": {
+        "label": "Show map",
+        "description": "Show an interactive map of the route. Turn off to show only times and distances."
+      }
+    }
+  }
+}

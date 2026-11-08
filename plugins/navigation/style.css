@@ -1,0 +1,382 @@
+.nav-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 0;
+  color: var(--text-primary);
+}
+
+.nav-head {
+  min-width: 0;
+}
+
+.nav-route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+  font-size: var(--font-large, 1.25rem);
+  font-weight: 600;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.nav-arrow {
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.nav-modes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  grid-auto-flow: column;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.nav-mode {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  text-align: left;
+}
+
+button.nav-mode {
+  cursor: pointer;
+}
+
+button.nav-mode:hover:not(:disabled) {
+  background: var(--bg-hover);
+}
+
+button.nav-mode:focus-visible {
+  outline: 2px solid var(--text-link, var(--text-primary));
+  outline-offset: 2px;
+}
+
+button.nav-mode[aria-pressed="true"] {
+  border-color: var(--text-link, var(--text-primary));
+  background: var(--bg-hover);
+}
+
+button.nav-mode:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.nav-mode-icon {
+  flex: none;
+  width: 1.25rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+button.nav-mode[aria-pressed="true"] .nav-mode-icon {
+  color: var(--text-link, var(--text-primary));
+}
+
+.nav-mode-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+  flex: none;
+}
+
+/* Mode name on top, then time and distance side by side. Each figure stays whole: when the card is too
+   narrow for both ("16 days 19 hr" and "1,121 mi"), the distance moves under the time. */
+.nav-mode-text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.45rem;
+  min-width: 0;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.nav-mode-text > .nav-mode-name {
+  flex-basis: 100%;
+}
+
+.nav-mode-ferry {
+  margin-left: 0.35em;
+  font-size: 0.9em;
+}
+
+.nav-mode-time,
+.nav-mode-dist {
+  white-space: nowrap;
+}
+
+.nav-modes-static .nav-mode-text {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  margin-left: auto;
+  text-align: right;
+  justify-content: flex-end;
+}
+
+.nav-mode-name {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.nav-modes-static .nav-mode-name {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.nav-mode-time {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-mode-dist {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-note {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.nav-map {
+  position: relative;
+  height: 210px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg-hover);
+  isolation: isolate;
+}
+
+.nav-map[hidden] {
+  display: none;
+}
+
+.nav-map-status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+/* leaflet.css loads after this file, so every override is scoped under .nav-map to win. Leaflet puts its
+   leaflet-container class on the .nav-map element itself. */
+/* Tiles at fractional offsets leave hairline gaps in Chromium. Behind the tiles, a colour close to the
+   OpenStreetMap land colour keeps those gaps invisible, where the theme background would show as lines. */
+.nav-map.leaflet-container {
+  background: #f2efe9;
+  font: inherit;
+}
+
+/* OpenStreetMap tiles come in one light style, so the dark theme inverts the tile layer and turns the hues
+   back, which keeps water blue and makes land dark. The route and markers sit in other layers and keep
+   their colours. The background is the inverted land colour, so tile seams stay hidden. */
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .nav-map .leaflet-tile-pane {
+    filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.85) saturate(0.6);
+  }
+
+  :root:where(:not([data-theme="light"])) .nav-map.leaflet-container {
+    background: #22211f;
+  }
+}
+
+[data-theme="dark"] .nav-map .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.85) saturate(0.6);
+}
+
+[data-theme="dark"] .nav-map.leaflet-container {
+  background: #22211f;
+}
+
+.nav-map .leaflet-bar {
+  border: 1px solid var(--border-light);
+  box-shadow: none;
+}
+
+.nav-map .leaflet-bar a {
+  background: var(--bg-light);
+  color: var(--text-primary);
+  border-bottom-color: var(--border-light);
+}
+
+.nav-map .leaflet-bar a:hover,
+.nav-map .leaflet-bar a:focus {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.nav-map .leaflet-bar a.leaflet-disabled {
+  background: var(--bg-light);
+  color: var(--text-secondary);
+  opacity: 0.5;
+}
+
+.nav-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.nav-open {
+  font-size: 0.875rem;
+  color: var(--text-link, var(--text-primary));
+  text-decoration: none;
+}
+
+.nav-open:hover,
+.nav-open:focus-visible {
+  text-decoration: underline;
+}
+
+.nav-credit a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.nav-credit a:hover,
+.nav-credit a:focus-visible {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.nav-open-icon {
+  margin-left: 0.3em;
+  font-size: 0.75em;
+  vertical-align: 0.05em;
+}
+
+/* Text for screen readers only. */
+.nav-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* "Distance to chicago": waiting for, or asking for, the visitor's position. */
+.nav-locate:not([data-nav-locate-state="finding"]) .nav-skel {
+  display: none;
+}
+
+.nav-place-typed {
+  text-transform: capitalize;
+}
+
+.nav-retry {
+  align-self: flex-start;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--border-light);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-link, var(--text-primary));
+  font: inherit;
+  cursor: pointer;
+}
+
+.nav-retry:hover,
+.nav-retry:focus-visible {
+  background: var(--bg-hover);
+}
+
+.nav-retry[hidden] {
+  display: none;
+}
+
+/* The skeleton painted while the card is built. */
+.nav-skel {
+  display: block;
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--bg-hover) 25%, var(--border-light) 50%, var(--bg-hover) 75%);
+  background-size: 200% 100%;
+  animation: nav-shimmer 1.4s ease-in-out infinite;
+}
+
+.nav-skel-title {
+  width: 45%;
+  height: 1.5rem;
+}
+
+.nav-skel-line {
+  width: 30%;
+  height: 0.9rem;
+  margin-top: 0.45rem;
+}
+
+.nav-skel-mode {
+  height: 3.1rem;
+  border-radius: 10px;
+}
+
+.nav-skel-map {
+  height: 210px;
+  border-radius: 10px;
+}
+
+@keyframes nav-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-skel {
+    animation: none;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Phones show only the place names in the heading; the regions would wrap it over several lines. */
+  .nav-place-detail {
+    display: none;
+  }
+
+  .nav-modes {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-flow: row;
+  }
+
+  .nav-modes:not(.nav-modes-static) .nav-mode-text > .nav-mode-name {
+    flex-basis: 4rem;
+  }
+
+  .nav-map,
+  .nav-skel-map {
+    height: 200px;
+  }
+
+  .nav-skel-mode {
+    height: 2.4rem;
+  }
+}

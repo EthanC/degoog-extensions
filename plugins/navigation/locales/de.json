@@ -1,0 +1,76 @@
+{
+  "navigation": {
+    "name": "Navigation",
+    "description": "Zeigt eine Karte mit Fahr-, Rad-, Geh- und geschätzten Flugzeiten und Entfernungen zwischen zwei Orten, für Suchen wie „new york to philadelphia“ oder „directions from san francisco to los angeles“. Nutzt OpenStreetMap-Daten.",
+    "modes": {
+      "car": "Auto",
+      "bike": "Rad",
+      "foot": "Zu Fuß",
+      "plane": "Flug"
+    },
+    "labels": {
+      "modes": "Verkehrsmittel",
+      "map": "Routenkarte",
+      "loading": "Route wird geladen…",
+      "loadingMap": "Karte wird geladen…",
+      "mapUnavailable": "Karte nicht verfügbar",
+      "openOsm": "In OpenStreetMap öffnen",
+      "newTab": "Öffnet in einem neuen Tab",
+      "fixMap": "Karte verbessern",
+      "routingBy": "Routing: {name}",
+      "geocodingBy": "Orte: {name}",
+      "unavailable": "—",
+      "unavailableNow": "Reisezeiten sind gerade nicht verfügbar. Luftlinie: {distance}.",
+      "noRoute": "Keine Straßenroute gefunden. Luftlinie: {distance}.",
+      "flightNote": "Keine Straßenroute gefunden. Die Flugzeit ist eine Schätzung für einen Direktflug.",
+      "flightEstimate": "Geschätzte Zeit für einen Direktflug, kein Flugplan.",
+      "yourLocation": "Dein Standort",
+      "ferry": "Mit Fähre"
+    },
+    "locate": {
+      "finding": "Standort wird ermittelt…",
+      "denied": "Erlaube dieser Seite im Browser den Zugriff auf deinen Standort und versuche es erneut.",
+      "unavailable": "Dein Standort ist nicht verfügbar. Prüfe, ob die Ortungsdienste aktiviert sind, und versuche es erneut.",
+      "insecure": "Dein Browser teilt deinen Standort nur mit Seiten über eine sichere (https) Verbindung.",
+      "failed": "Die Route ab deinem Standort konnte nicht geladen werden.",
+      "retry": "Erneut versuchen"
+    },
+    "settings": {
+      "geocoder": {
+        "label": "Geocoder",
+        "description": "Dienst, der die Orte findet, beide mit OpenStreetMap-Daten. Gesendet werden nur die Ortsnamen. Der öffentliche Nominatim-Server erlaubt eine Anfrage pro Sekunde für alle Besucher zusammen."
+      },
+      "geocoderUrl": {
+        "label": "Geocoder-Adresse",
+        "description": "Leer lassen für den öffentlichen Server des gewählten Geocoders, oder die Adresse eines eigenen Photon- oder Nominatim-Servers eingeben.",
+        "placeholder": "https://photon.komoot.io"
+      },
+      "routerUrl": {
+        "label": "Routing-Adresse",
+        "description": "OSRM-Routendienst. {profile} wird zu car, bike oder foot. Ohne {profile} werden nur Fahrzeiten gezeigt. Standard ist der FOSSGIS-Server von openstreetmap.org.",
+        "placeholder": "https://routing.openstreetmap.de/routed-{profile}/route/v1/driving"
+      },
+      "tileUrl": {
+        "label": "Adresse der Kartenkacheln",
+        "description": "Kachelserver mit {z}, {x} und {y}. Dein degoog-Server lädt und speichert die Kacheln, Besucher kontaktieren ihn nie.",
+        "placeholder": "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+      },
+      "tileAttribution": {
+        "label": "Kartennachweis",
+        "description": "Nachweis unter der Karte. Behalte den OpenStreetMap-Nachweis, den dessen Lizenz verlangt."
+      },
+      "units": {
+        "label": "Einheiten",
+        "description": "Automatisch nutzt Meilen für Besucher, deren Sprache ein Land mit Meilen nennt, etwa die USA."
+      },
+      "bareTriggers": {
+        "label": "Ortspaare allein erkennen",
+        "description": "Zeigt das Panel für Suchen wie „new york to philadelphia“. Ausschalten, um ein Wort wie directions, distance oder how far zu verlangen."
+      },
+      "showMap": {
+        "label": "Karte zeigen",
+        "description": "Zeigt eine interaktive Karte der Route. Ausschalten, um nur Zeiten und Entfernungen zu zeigen."
+      }
+    }
+  }
+}

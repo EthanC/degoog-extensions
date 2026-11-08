@@ -1,0 +1,205 @@
+{
+ "https://nominatim.openstreetmap.org/search?q=new+york&format=jsonv2&limit=8&addressdetails=1&namedetails=1&accept-language=en-US&featureType=settlement": {
+  "status": 200,
+  "body": [
+   {
+    "osm_type": "relation",
+    "osm_id": 175905,
+    "lat": "40.7127281",
+    "lon": "-74.0060152",
+    "category": "boundary",
+    "type": "administrative",
+    "place_rank": 10,
+    "addresstype": "city",
+    "name": "New York",
+    "display_name": "New York, United States",
+    "address": {
+     "city": "New York",
+     "state": "New York",
+     "country": "United States",
+     "country_code": "us"
+    },
+    "namedetails": {
+     "name": "New York",
+     "name:en": "New York",
+     "name:de": "New York",
+     "name:fr": "New York"
+    }
+   },
+   {
+    "osm_type": "relation",
+    "osm_id": 61320,
+    "lat": "43.1561681",
+    "lon": "-75.8449946",
+    "category": "boundary",
+    "type": "administrative",
+    "place_rank": 8,
+    "addresstype": "state",
+    "name": "New York",
+    "display_name": "New York, United States",
+    "address": {
+     "state": "New York",
+     "country": "United States",
+     "country_code": "us"
+    },
+    "namedetails": {
+     "name": "New York",
+     "name:en": "New York",
+     "name:fr": "New York"
+    }
+   }
+  ]
+ },
+ "https://nominatim.openstreetmap.org/search?q=philadelphia&format=jsonv2&limit=8&addressdetails=1&namedetails=1&accept-language=en-US&featureType=settlement": {
+  "status": 200,
+  "body": [
+   {
+    "osm_type": "relation",
+    "osm_id": 188022,
+    "lat": "39.9527237",
+    "lon": "-75.1635262",
+    "category": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "addresstype": "city",
+    "name": "Philadelphia",
+    "display_name": "Philadelphia, Philadelphia County, Pennsylvania, United States",
+    "address": {
+     "city": "Philadelphia",
+     "county": "Philadelphia County",
+     "state": "Pennsylvania",
+     "country": "United States",
+     "country_code": "us"
+    },
+    "namedetails": {
+     "name": "Philadelphia",
+     "name:en": "Philadelphia",
+     "name:de": "Philadelphia",
+     "name:fr": "Philadelphie"
+    }
+   },
+   {
+    "osm_type": "relation",
+    "osm_id": 417845,
+    "lat": "40.0114538",
+    "lon": "-75.1326504",
+    "category": "boundary",
+    "type": "administrative",
+    "place_rank": 12,
+    "addresstype": "county",
+    "name": "Philadelphia County",
+    "display_name": "Philadelphia County, Pennsylvania, United States",
+    "address": {
+     "county": "Philadelphia County",
+     "state": "Pennsylvania",
+     "country": "United States",
+     "country_code": "us"
+    },
+    "namedetails": {
+     "name": "Philadelphia County",
+     "name:en": "Philadelphia County",
+     "name:de": "Philadelphia",
+     "name:fr": "Comté de Philadelphie"
+    }
+   },
+   {
+    "osm_type": "relation",
+    "osm_id": 5740653,
+    "lat": "32.7703841",
+    "lon": "-89.1153488",
+    "category": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "addresstype": "town",
+    "name": "Philadelphia",
+    "display_name": "Philadelphia, Neshoba County, Mississippi, 39350, United States",
+    "address": {
+     "town": "Philadelphia",
+     "county": "Neshoba County",
+     "state": "Mississippi",
+     "country": "United States",
+     "country_code": "us"
+    },
+    "namedetails": {
+     "name": "Philadelphia",
+     "name:en": "Philadelphia",
+     "name:de": "Philadelphia",
+     "name:fr": "Philadelphia"
+    }
+   },
+   {
+    "osm_type": "relation",
+    "osm_id": 175996,
+    "lat": "44.1546220",
+    "lon": "-75.7088470",
+    "category": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "addresstype": "village",
+    "name": "Village of Philadelphia",
+    "display_name": "Village of Philadelphia, Town of Philadelphia, Jefferson County, New York, 13673, United States",
+    "address": {
+     "county": "Jefferson County",
+     "state": "New York",
+     "country": "United States",
+     "country_code": "us"
+    },
+    "namedetails": {
+     "name": "Village of Philadelphia",
+     "name:en": "Village of Philadelphia",
+     "name:de": "Philadelphia",
+     "name:fr": "Village de Philadelphia"
+    }
+   },
+   {
+    "osm_type": "relation",
+    "osm_id": 13580683,
+    "lat": "44.1546220",
+    "lon": "-75.7088470",
+    "category": "boundary",
+    "type": "administrative",
+    "place_rank": 14,
+    "addresstype": "village",
+    "name": "Town of Philadelphia",
+    "display_name": "Town of Philadelphia, Jefferson County, New York, 13673, United States",
+    "address": {
+     "county": "Jefferson County",
+     "state": "New York",
+     "country": "United States",
+     "country_code": "us"
+    },
+    "namedetails": {
+     "name": "Town of Philadelphia",
+     "name:en": "Town of Philadelphia",
+     "name:de": "Philadelphia",
+     "name:fr": "Ville de Philadelphia"
+    }
+   },
+   {
+    "osm_type": "node",
+    "osm_id": 1643504896,
+    "lat": "31.9515694",
+    "lon": "35.9239625",
+    "category": "place",
+    "type": "city",
+    "place_rank": 15,
+    "addresstype": "city",
+    "name": "Amman",
+    "display_name": "Amman, Amman Sub-District, Amman Qasabah District, Amman, 11110, Jordan",
+    "address": {
+     "city": "Amman",
+     "county": "Amman Sub-District",
+     "state": "Amman",
+     "country": "Jordan",
+     "country_code": "jo"
+    },
+    "namedetails": {
+     "name": "عمان",
+     "name:en": "Amman",
+     "name:de": "Amman",
+     "name:fr": "Amman"
+    }
+   }
+  ]
+ }
+}
