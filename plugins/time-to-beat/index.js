@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 
 const NS = "ttb";
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const USER_AGENT = `degoog-time-to-beat/${VERSION} (+https://github.com/EthanC/degoog-extensions)`;
 const TOKEN_URL = "https://id.twitch.tv/oauth2/token";
 const API_URL = "https://api.igdb.com/v4";

@@ -77,7 +77,6 @@
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--text-secondary);
-  overflow-wrap: anywhere;
 }
 
 .ttb-value {
@@ -125,8 +124,9 @@
   font-size: 0.75em;
 }
 
-/* Three tiles need about 300px. In the desktop sidebar each time gets a row of its own instead. */
-@container ttb-card (max-width: 300px) {
+/* Three tiles need about 24rem, so the longest label ("Completionist", "Komplettierung") fits on one line.
+   Narrower cards, such as the desktop sidebar or a phone, give each time a row of its own instead. */
+@container ttb-card (max-width: 24rem) {
   .ttb-times {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.35rem;
