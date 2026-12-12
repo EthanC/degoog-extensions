@@ -21,6 +21,7 @@ Extensions for [degoog](https://github.com/degoog-org/degoog) search.
 | [QR Code Scanner](plugins/qr-scanner) | slot, command | Reads QR codes from an image you browse for, paste, drag in or link to, from searches such as `qr code reader` or the `!qrscan` bang. Images are decoded in your browser. |
 | [Fandom](plugins/fandom) | slot | Shows a knowledge panel with an image, opening text, infobox facts and a link when a search names a page on the Fandom wikis you add, such as `callofduty.fandom.com`. |
 | [Navigation](plugins/navigation) | slot | Shows a map with driving, cycling, walking and estimated flight times and distances between two places, for searches such as `new york to philadelphia` or `directions from san francisco to los angeles`. Uses OpenStreetMap data. |
+| [Time to Beat](plugins/time-to-beat) | slot | Shows how long a game takes to beat (Main Story, Main + Sides and Completionist) when a search names a game, such as `hotline miami` or `how long to beat hotline miami`. Uses IGDB data and needs a free Twitch application. |
 
 ## Development
 

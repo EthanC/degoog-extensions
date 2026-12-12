@@ -1,0 +1,33 @@
+{
+  "ttb": {
+    "name": "Spieldauer",
+    "description": "Zeigt, wie lange ein Spiel dauert (Hauptstory, Hauptstory mit Extras und 100 %), wenn eine Suche ein Spiel nennt. Die Daten stammen von IGDB.",
+    "labels": {
+      "main": "Hauptstory",
+      "extra": "Story + Extras",
+      "complete": "Komplettierung"
+    },
+    "noTime": "Noch keine Zeit eingereicht",
+    "coverAlt": "Cover von {name}",
+    "submissions": "{count} eingereichte Zeiten",
+    "source": "Auf IGDB ansehen",
+    "settings": {
+      "clientId": {
+        "label": "Twitch-Client-ID",
+        "description": "IGDB liefert seine Daten über Twitch. Registriere unter dev.twitch.tv/console eine Anwendung (Client-Typ Confidential) und füge ihre Client-ID hier ein. Gesucht wird erst, wenn beide Felder ausgefüllt sind."
+      },
+      "clientSecret": {
+        "label": "Twitch-Client-Secret",
+        "description": "Das Client-Secret derselben Anwendung. Es bleibt auf deinem degoog-Server."
+      },
+      "bareMatch": {
+        "label": "Spieltitel allein erkennen",
+        "description": "Zeiten anzeigen, wenn die ganze Suche ein Spieltitel ist, etwa „hollow knight“. Ausgeschaltet braucht es eine Wendung wie „how long to beat“ oder „hltb“."
+      },
+      "showImage": {
+        "label": "Cover anzeigen",
+        "description": "Das Cover des Spiels anzeigen. Cover werden über den Bild-Proxy von degoog geladen."
+      }
+    }
+  }
+}

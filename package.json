@@ -63,6 +63,14 @@
       "version": "1.0.0",
       "type": "slot",
       "minDegoogVersion": "1.1.0"
+    },
+    {
+      "path": "plugins/time-to-beat",
+      "name": "Time to Beat",
+      "description": "Shows how long a game takes to beat (Main Story, Main + Sides and Completionist) when a search names a game, such as “hotline miami” or “how long to beat hotline miami”. Uses IGDB data and needs a free Twitch application.",
+      "version": "1.0.0",
+      "type": "slot",
+      "minDegoogVersion": "1.1.0"
     }
   ]
 }

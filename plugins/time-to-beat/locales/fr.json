@@ -1,0 +1,33 @@
+{
+  "ttb": {
+    "name": "Durée de jeu",
+    "description": "Indique combien de temps il faut pour finir un jeu (histoire principale, histoire et extras, 100 %) quand une recherche nomme un jeu, avec les données d’IGDB.",
+    "labels": {
+      "main": "Histoire",
+      "extra": "Histoire + extras",
+      "complete": "100 %"
+    },
+    "noTime": "Aucun temps soumis pour l’instant",
+    "coverAlt": "Jaquette de {name}",
+    "submissions": "{count} temps soumis",
+    "source": "Voir sur IGDB",
+    "settings": {
+      "clientId": {
+        "label": "ID client Twitch",
+        "description": "Les données d’IGDB passent par Twitch. Enregistrez une application sur dev.twitch.tv/console (type de client Confidential) et collez ici son ID client. Rien n’est recherché tant que les deux champs ne sont pas remplis."
+      },
+      "clientSecret": {
+        "label": "Secret client Twitch",
+        "description": "Le secret client de la même application. Il reste sur votre serveur degoog."
+      },
+      "bareMatch": {
+        "label": "Reconnaître les titres seuls",
+        "description": "Afficher les durées quand toute la recherche est un titre de jeu, comme « hollow knight ». Désactivé, il faut une expression comme « how long to beat » ou « hltb »."
+      },
+      "showImage": {
+        "label": "Afficher la jaquette",
+        "description": "Afficher la jaquette du jeu. Les jaquettes passent par le proxy d’images de degoog."
+      }
+    }
+  }
+}

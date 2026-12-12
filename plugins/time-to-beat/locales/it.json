@@ -1,0 +1,33 @@
+{
+  "ttb": {
+    "name": "Durata di gioco",
+    "description": "Mostra quanto dura un gioco (storia principale, storia con extra e 100%) quando una ricerca nomina un gioco, con i dati di IGDB.",
+    "labels": {
+      "main": "Storia",
+      "extra": "Storia + extra",
+      "complete": "Completista"
+    },
+    "noTime": "Ancora nessun tempo inviato",
+    "coverAlt": "Copertina di {name}",
+    "submissions": "{count} tempi inviati",
+    "source": "Vedi su IGDB",
+    "settings": {
+      "clientId": {
+        "label": "ID client Twitch",
+        "description": "I dati di IGDB passano da Twitch. Registra un’applicazione su dev.twitch.tv/console (tipo di client Confidential) e incolla qui il suo ID client. Non si cerca nulla finché entrambi i campi non sono compilati."
+      },
+      "clientSecret": {
+        "label": "Segreto client Twitch",
+        "description": "Il segreto client della stessa applicazione. Resta sul tuo server degoog."
+      },
+      "bareMatch": {
+        "label": "Riconoscere i titoli da soli",
+        "description": "Mostra i tempi quando l’intera ricerca è il titolo di un gioco, come “hollow knight”. Se disattivato serve una frase come “how long to beat” o “hltb”."
+      },
+      "showImage": {
+        "label": "Mostra la copertina",
+        "description": "Mostra la copertina del gioco. Le copertine passano dal proxy immagini di degoog."
+      }
+    }
+  }
+}

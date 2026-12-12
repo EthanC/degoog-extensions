@@ -1,0 +1,33 @@
+{
+  "ttb": {
+    "name": "Time to Beat",
+    "description": "Shows how long a game takes to beat (main story, main story plus extras, and 100%) when a search names a game, using IGDB data.",
+    "labels": {
+      "main": "Main Story",
+      "extra": "Main + Sides",
+      "complete": "Completionist"
+    },
+    "noTime": "No time submitted yet",
+    "coverAlt": "{name} cover",
+    "submissions": "{count} submitted times",
+    "source": "View on IGDB",
+    "settings": {
+      "clientId": {
+        "label": "Twitch client ID",
+        "description": "IGDB’s data comes through Twitch. Register an application at dev.twitch.tv/console (client type Confidential) and paste its client ID here. Nothing is looked up until both fields are set."
+      },
+      "clientSecret": {
+        "label": "Twitch client secret",
+        "description": "The same application’s client secret. It stays on your degoog server."
+      },
+      "bareMatch": {
+        "label": "Match game titles on their own",
+        "description": "Show times when the whole search is a game title, such as “hollow knight”. Turn off to need a phrase such as “how long to beat” or “hltb”."
+      },
+      "showImage": {
+        "label": "Show cover art",
+        "description": "Show the game’s cover. Covers are loaded through degoog’s image proxy."
+      }
+    }
+  }
+}
