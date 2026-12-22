@@ -1,0 +1,67 @@
+{
+  "ptr": {
+    "name": "Proton Translate",
+    "description": "Translates text between 75 languages with Proton Translate, for searches such as “translate good morning to french”. Needs your own Proton API key.",
+    "labels": {
+      "from": "Translate from",
+      "to": "Translate to",
+      "detect": "Detect language",
+      "swap": "Swap languages",
+      "input": "Text to translate",
+      "placeholder": "Enter text",
+      "translate": "Translate",
+      "copy": "Copy translation",
+      "copied": "Copied",
+      "loading": "Translating…",
+      "detected": "Detected: {language}",
+      "brand": "Proton Translate"
+    },
+    "status": {
+      "unavailable": "Translation is unavailable right now.",
+      "busy": "Too many translations right now. Try again in a minute.",
+      "limit": "Today’s translation limit has been reached.",
+      "tooLong": "That text is too long. The limit is {max} characters.",
+      "expired": "This panel has expired. Search again to translate.",
+      "slow": "The translation took too long. Search again to retry.",
+      "same": "This text is already in {language}. Choose another language.",
+      "sameStatic": "This text is already in {language}. Name a language in your search, such as “to german”."
+    },
+    "admin": {
+      "noKey": "No API key is set, so nothing is translated. Add one in the plugin’s settings. Only signed-in admins see this note.",
+      "badKey": "The saved API key has characters no key can have, so nothing is translated. Paste it again in the plugin’s settings. Only signed-in admins see this note.",
+      "key": "Proton rejected the API key. Check it in the plugin’s settings.",
+      "access": "This Proton account has no Lumo API access.",
+      "credit": "This Proton account is out of API credits."
+    },
+    "settings": {
+      "apiKey": {
+        "label": "Proton API key",
+        "description": "Create a key under API keys at account.proton.me/translate/api-usage. It needs a Proton plan with Lumo API access, and translations are paid from that plan’s credits. The key stays on your degoog server. Nothing is translated until it is set."
+      },
+      "defaultTarget": {
+        "label": "Translate into",
+        "description": "The language for searches that name none, such as “translate bonjour”. The visitor’s language comes from their browser, with English as the fallback."
+      },
+      "formality": {
+        "label": "Formality",
+        "description": "Whether translations address the reader formally or informally, in languages that make the difference."
+      },
+      "maxChars": {
+        "label": "Longest text",
+        "description": "The most characters one translation may have, from 20 to 5000. Longer texts are not sent."
+      },
+      "dailyChars": {
+        "label": "Daily character limit",
+        "description": "The most characters sent to Proton per day (UTC), for all visitors together. Proton bills 5 credits per million characters. 0 turns the limit off."
+      },
+      "bareMatch": {
+        "label": "Match “… in <language>” on its own",
+        "description": "Also translate searches without the word translate, such as “good morning in italian”. Searches such as “news in german” then show a translation too."
+      },
+      "interactive": {
+        "label": "Let visitors type in the panel",
+        "description": "Show a text box, language menus and a Translate button, and open an empty translator for searches such as “translate” or “english to spanish”. Turn off to only translate what was searched for."
+      }
+    }
+  }
+}

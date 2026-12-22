@@ -71,6 +71,14 @@
       "version": "1.0.1",
       "type": "slot",
       "minDegoogVersion": "1.1.0"
+    },
+    {
+      "path": "plugins/proton-translate",
+      "name": "Proton Translate",
+      "description": "Translates text between 75 languages with Proton Translate, for searches such as “translate good morning to french” or “english to spanish”. Needs your own Proton API key.",
+      "version": "1.0.0",
+      "type": "slot",
+      "minDegoogVersion": "1.1.0"
     }
   ]
 }

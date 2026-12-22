@@ -1,0 +1,67 @@
+{
+  "ptr": {
+    "name": "Proton Translate",
+    "description": "Traduit du texte entre 75 langues avec Proton Translate, pour des recherches comme « translate good morning to french ». Nécessite votre propre clé API Proton.",
+    "labels": {
+      "from": "Traduire depuis",
+      "to": "Traduire vers",
+      "detect": "Détecter la langue",
+      "swap": "Inverser les langues",
+      "input": "Texte à traduire",
+      "placeholder": "Saisissez un texte",
+      "translate": "Traduire",
+      "copy": "Copier la traduction",
+      "copied": "Copié",
+      "loading": "Traduction en cours…",
+      "detected": "Langue détectée : {language}",
+      "brand": "Proton Translate"
+    },
+    "status": {
+      "unavailable": "La traduction est indisponible pour le moment.",
+      "busy": "Trop de traductions en ce moment. Réessayez dans une minute.",
+      "limit": "La limite de traduction du jour est atteinte.",
+      "tooLong": "Ce texte est trop long. La limite est de {max} caractères.",
+      "expired": "Ce panneau a expiré. Relancez la recherche pour traduire.",
+      "slow": "La traduction a pris trop de temps. Relancez la recherche pour réessayer.",
+      "same": "Ce texte est déjà dans cette langue ({language}). Choisissez-en une autre.",
+      "sameStatic": "Ce texte est déjà dans cette langue ({language}). Indiquez une langue dans votre recherche, par exemple « to german »."
+    },
+    "admin": {
+      "noKey": "Aucune clé API n’est définie, donc rien n’est traduit. Ajoutez-la dans les paramètres du plugin. Seuls les administrateurs connectés voient cette note.",
+      "badKey": "La clé API enregistrée contient des caractères qu’aucune clé ne peut avoir, donc rien n’est traduit. Collez-la de nouveau dans les paramètres du plugin. Seuls les administrateurs connectés voient cette note.",
+      "key": "Proton a refusé la clé API. Vérifiez-la dans les paramètres du plugin.",
+      "access": "Ce compte Proton n’a pas accès à l’API Lumo.",
+      "credit": "Ce compte Proton n’a plus de crédits API."
+    },
+    "settings": {
+      "apiKey": {
+        "label": "Clé API Proton",
+        "description": "Créez une clé dans « API keys » sur account.proton.me/translate/api-usage. Elle nécessite une offre Proton avec accès à l’API Lumo, et les traductions sont payées avec les crédits de cette offre. La clé reste sur votre serveur degoog. Rien n’est traduit tant qu’elle n’est pas définie."
+      },
+      "defaultTarget": {
+        "label": "Traduire vers",
+        "description": "La langue pour les recherches qui n’en nomment aucune, comme « translate bonjour ». La langue du visiteur vient de son navigateur, avec l’anglais par défaut."
+      },
+      "formality": {
+        "label": "Registre",
+        "description": "Si les traductions s’adressent au lecteur de façon formelle ou familière, dans les langues qui font la différence."
+      },
+      "maxChars": {
+        "label": "Texte le plus long",
+        "description": "Le nombre maximal de caractères d’une traduction, de 20 à 5000. Les textes plus longs ne sont pas envoyés."
+      },
+      "dailyChars": {
+        "label": "Limite quotidienne de caractères",
+        "description": "Le nombre maximal de caractères envoyés à Proton par jour (UTC), pour tous les visiteurs réunis. Proton facture 5 crédits par million de caractères. 0 désactive la limite."
+      },
+      "bareMatch": {
+        "label": "Reconnaître « … in <langue> » seul",
+        "description": "Traduit aussi les recherches sans le mot translate, comme « good morning in italian ». Des recherches comme « news in german » affichent alors aussi une traduction."
+      },
+      "interactive": {
+        "label": "Laisser les visiteurs écrire dans le panneau",
+        "description": "Affiche une zone de texte, des menus de langues et un bouton Traduire, et ouvre un traducteur vide pour des recherches comme « translate » ou « english to spanish ». Désactivez pour ne traduire que ce qui a été recherché."
+      }
+    }
+  }
+}

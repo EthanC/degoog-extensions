@@ -1,0 +1,67 @@
+{
+  "ptr": {
+    "name": "Proton Translate",
+    "description": "Übersetzt Text zwischen 75 Sprachen mit Proton Translate, bei Suchen wie „translate good morning to french“. Benötigt einen eigenen Proton-API-Schlüssel.",
+    "labels": {
+      "from": "Übersetzen aus",
+      "to": "Übersetzen in",
+      "detect": "Sprache erkennen",
+      "swap": "Sprachen tauschen",
+      "input": "Zu übersetzender Text",
+      "placeholder": "Text eingeben",
+      "translate": "Übersetzen",
+      "copy": "Übersetzung kopieren",
+      "copied": "Kopiert",
+      "loading": "Wird übersetzt …",
+      "detected": "Erkannt: {language}",
+      "brand": "Proton Translate"
+    },
+    "status": {
+      "unavailable": "Die Übersetzung ist gerade nicht verfügbar.",
+      "busy": "Gerade gibt es zu viele Übersetzungen. Versuche es in einer Minute noch einmal.",
+      "limit": "Das heutige Übersetzungslimit ist erreicht.",
+      "tooLong": "Der Text ist zu lang. Erlaubt sind höchstens {max} Zeichen.",
+      "expired": "Dieses Feld ist abgelaufen. Suche erneut, um zu übersetzen.",
+      "slow": "Die Übersetzung hat zu lange gedauert. Suche erneut, um es noch einmal zu versuchen.",
+      "same": "Dieser Text ist bereits auf {language}. Wähle eine andere Sprache.",
+      "sameStatic": "Dieser Text ist bereits auf {language}. Nenne in der Suche eine Sprache, etwa „to german“."
+    },
+    "admin": {
+      "noKey": "Es ist kein API-Schlüssel hinterlegt, daher wird nichts übersetzt. Trage ihn in den Einstellungen des Plugins ein. Diesen Hinweis sehen nur angemeldete Admins.",
+      "badKey": "Der gespeicherte API-Schlüssel enthält Zeichen, die kein Schlüssel haben kann, daher wird nichts übersetzt. Füge ihn in den Einstellungen des Plugins erneut ein. Diesen Hinweis sehen nur angemeldete Admins.",
+      "key": "Proton hat den API-Schlüssel abgelehnt. Prüfe ihn in den Einstellungen des Plugins.",
+      "access": "Dieses Proton-Konto hat keinen Zugriff auf die Lumo-API.",
+      "credit": "Dieses Proton-Konto hat kein API-Guthaben mehr."
+    },
+    "settings": {
+      "apiKey": {
+        "label": "Proton-API-Schlüssel",
+        "description": "Erstelle einen Schlüssel unter „API keys“ auf account.proton.me/translate/api-usage. Dafür ist ein Proton-Tarif mit Lumo-API-Zugriff nötig, und Übersetzungen werden aus dessen Guthaben bezahlt. Der Schlüssel bleibt auf deinem degoog-Server. Ohne ihn wird nichts übersetzt."
+      },
+      "defaultTarget": {
+        "label": "Übersetzen in",
+        "description": "Die Sprache für Suchen, die keine nennen, etwa „translate bonjour“. Die Sprache des Besuchers kommt aus seinem Browser, sonst gilt Englisch."
+      },
+      "formality": {
+        "label": "Anrede",
+        "description": "Ob Übersetzungen den Leser förmlich oder vertraut ansprechen, in Sprachen, die das unterscheiden."
+      },
+      "maxChars": {
+        "label": "Längster Text",
+        "description": "Wie viele Zeichen eine Übersetzung höchstens haben darf, von 20 bis 5000. Längere Texte werden nicht gesendet."
+      },
+      "dailyChars": {
+        "label": "Tägliches Zeichenlimit",
+        "description": "Wie viele Zeichen pro Tag (UTC) höchstens an Proton gesendet werden, für alle Besucher zusammen. Proton berechnet 5 Credits pro Million Zeichen. 0 schaltet das Limit aus."
+      },
+      "bareMatch": {
+        "label": "„… in <Sprache>“ auch allein erkennen",
+        "description": "Auch Suchen ohne das Wort translate übersetzen, etwa „good morning in italian“. Suchen wie „news in german“ zeigen dann ebenfalls eine Übersetzung."
+      },
+      "interactive": {
+        "label": "Besucher im Feld tippen lassen",
+        "description": "Zeigt ein Textfeld, Sprachmenüs und eine Schaltfläche zum Übersetzen und öffnet bei Suchen wie „translate“ oder „english to spanish“ einen leeren Übersetzer. Ausgeschaltet wird nur übersetzt, wonach gesucht wurde."
+      }
+    }
+  }
+}
